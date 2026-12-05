@@ -1,0 +1,39 @@
+# OS Metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary & Local Preview Files
+*_preview.html
+*ЧЕРНОВА*
+*.tmp
+*.bak
+*.log
+
+# Sensitive credentials & keys
+*.pem
+*.key
+*.env
+*.secret
+*.lic
+*.bundle
+
+# Zero-Code-Outside Security Lock (block code, model weights, containers, logs)
+*.py
+*weights*.json
+*manifest*.json
+*.jsonl
+Dockerfile
+docker-compose.yml
+*.so
