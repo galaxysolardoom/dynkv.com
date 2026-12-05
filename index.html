@@ -896,8 +896,366 @@
     }
     .lightbox-close:hover { color: var(--cyan); }
     .lightbox-caption {
-      margin-top: 16px; font-size: 14px; color: #f1f5f9;
-      font-weight: 600; letter-spacing: 0.5px; text-align: center; max-width: 900px;
+      margin-top: 10px; font-size: 13.5px; color: #f1f5f9;
+      font-weight: 600; letter-spacing: 0.4px; text-align: center; max-width: 920px;
+      padding: 0 12px;
+    }
+
+    /* =========================================================
+       INTERACTIVE HARDWARE & UI GALLERIES + PRO LIGHTBOX
+       ========================================================= */
+    .dynkv-gallery {
+      margin-bottom: 18px;
+    }
+    .gallery-stage {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 45%, #0c1424 0%, #04070e 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      aspect-ratio: 16 / 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: zoom-in;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.58);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .dynkv-gallery-cyan .gallery-stage:hover {
+      border-color: rgba(0, 229, 255, 0.65);
+      box-shadow: 0 14px 38px rgba(0, 229, 255, 0.18);
+    }
+    .dynkv-gallery-purple .gallery-stage:hover {
+      border-color: rgba(192, 132, 252, 0.65);
+      box-shadow: 0 14px 38px rgba(192, 132, 252, 0.2);
+    }
+    .dynkv-gallery-gold .gallery-stage {
+      aspect-ratio: auto;
+      height: 360px;
+      padding: 12px;
+      border-color: rgba(251, 191, 36, 0.25);
+    }
+    .dynkv-gallery-gold .gallery-stage:hover {
+      border-color: rgba(251, 191, 36, 0.72);
+      box-shadow: 0 14px 38px rgba(251, 191, 36, 0.18);
+    }
+    .gallery-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      transition: opacity 0.22s ease, transform 0.3s ease;
+    }
+    .gallery-stage.is-portrait img {
+      width: auto;
+      border-radius: 20px;
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      box-shadow: 0 0 28px rgba(251, 191, 36, 0.22);
+    }
+    .gallery-stage:hover img {
+      transform: scale(1.018);
+    }
+    .gallery-counter-pill {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 3;
+      background: rgba(5, 8, 16, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      pointer-events: none;
+    }
+    .gallery-zoom-pill {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 3;
+      background: rgba(5, 8, 16, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #f8fafc;
+      border: 1px solid rgba(0, 229, 255, 0.38);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .gallery-zoom-pill:hover {
+      background: rgba(0, 229, 255, 0.2);
+      border-color: var(--cyan);
+    }
+    .gallery-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(5, 8, 16, 0.76);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 20px;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .gallery-nav-btn:hover {
+      background: rgba(0, 229, 255, 0.25);
+      border-color: var(--cyan);
+      transform: translateY(-50%) scale(1.08);
+    }
+    .gallery-nav-btn.prev { left: 10px; }
+    .gallery-nav-btn.next { right: 10px; }
+    .gallery-caption-bar {
+      padding: 10px 14px;
+      background: rgba(6, 10, 18, 0.96);
+      font-size: 12px;
+      color: #e2e8f0;
+      font-weight: 600;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      margin-top: 8px;
+      margin-bottom: 10px;
+    }
+    .gallery-filmstrip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .gallery-filmstrip.filmstrip-scroll {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(251, 191, 36, 0.45) rgba(255, 255, 255, 0.05);
+    }
+    .gallery-filmstrip.filmstrip-scroll .gallery-thumb {
+      flex: 0 0 112px;
+      scroll-snap-align: start;
+    }
+    .gallery-thumb {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1.5px solid rgba(255, 255, 255, 0.12);
+      background: #050810;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      opacity: 0.72;
+    }
+    .gallery-thumb:hover {
+      opacity: 1;
+      transform: translateY(-2px);
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+    .gallery-thumb.active {
+      opacity: 1;
+      border-color: var(--cyan);
+      box-shadow: 0 0 16px rgba(0, 229, 255, 0.32);
+    }
+    .dynkv-gallery-purple .gallery-thumb.active {
+      border-color: var(--purple);
+      box-shadow: 0 0 16px rgba(192, 132, 252, 0.35);
+    }
+    .dynkv-gallery-gold .gallery-thumb.active {
+      border-color: var(--gold);
+      box-shadow: 0 0 16px rgba(251, 191, 36, 0.35);
+    }
+    .gallery-thumb img {
+      width: 100%;
+      height: 76px;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery-thumb.thumb-contain img {
+      object-fit: contain;
+      background: #070b14;
+      padding: 4px;
+    }
+    .gallery-thumb-label {
+      padding: 5px 6px;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #cbd5e1;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      background: rgba(2, 4, 9, 0.9);
+    }
+
+    /* Pro Lightbox Enhancements */
+    .lb-topbar {
+      width: 100%;
+      max-width: 1180px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+      z-index: 4;
+    }
+    .lb-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .lb-title-pill {
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+    }
+    .lb-counter-pill {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #e2e8f0;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .lb-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lb-action-btn {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(0, 229, 255, 0.4);
+      color: #f8fafc;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lb-action-btn:hover {
+      background: rgba(0, 229, 255, 0.2);
+      border-color: var(--cyan);
+    }
+    .lb-stage {
+      position: relative;
+      width: 100%;
+      max-width: 1180px;
+      flex: 1 1 auto;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: auto;
+    }
+    .lightbox .lb-stage img {
+      max-width: 90vw;
+      max-height: 68vh;
+      transition: transform 0.25s ease;
+      cursor: zoom-in;
+      transform-origin: center center;
+    }
+    .lightbox .lb-stage.zoomed {
+      align-items: flex-start;
+      justify-content: flex-start;
+      padding: 20px;
+    }
+    .lightbox .lb-stage.zoomed img {
+      max-width: none;
+      max-height: none;
+      width: 145%;
+      height: auto;
+      cursor: zoom-out;
+    }
+    .lb-nav-btn {
+      position: fixed;
+      top: 46%;
+      transform: translateY(-50%);
+      z-index: 5;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(8, 12, 22, 0.85);
+      color: #fff;
+      font-size: 26px;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lb-nav-btn:hover {
+      border-color: var(--cyan);
+      background: rgba(0, 229, 255, 0.25);
+      transform: translateY(-50%) scale(1.08);
+    }
+    .lb-nav-btn.prev { left: 18px; }
+    .lb-nav-btn.next { right: 18px; }
+    .lb-thumbs {
+      display: flex;
+      gap: 8px;
+      max-width: 1100px;
+      overflow-x: auto;
+      padding: 8px 6px 2px 6px;
+      margin-top: 8px;
+      z-index: 4;
+    }
+    .lb-thumb-btn {
+      flex: 0 0 74px;
+      height: 52px;
+      border-radius: 9px;
+      overflow: hidden;
+      border: 1.5px solid rgba(255, 255, 255, 0.18);
+      background: #050810;
+      padding: 0;
+      cursor: pointer;
+      opacity: 0.6;
+      transition: all 0.2s ease;
+    }
+    .lb-thumb-btn.active, .lb-thumb-btn:hover {
+      opacity: 1;
+      border-color: var(--cyan);
+      box-shadow: 0 0 12px rgba(0, 229, 255, 0.4);
+    }
+    .lb-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border: none !important;
+      box-shadow: none !important;
+      border-radius: 0 !important;
+      max-width: none !important;
+      max-height: none !important;
+      display: block;
+    }
+    @media (max-width: 768px) {
+      .dynkv-gallery-gold .gallery-stage { height: 295px; }
+      .gallery-thumb img { height: 60px; }
+      .lb-nav-btn { width: 38px; height: 38px; font-size: 22px; }
+      .lb-nav-btn.prev { left: 8px; }
+      .lb-nav-btn.next { right: 8px; }
+      .lightbox .lb-stage img { max-height: 60vh; }
     }
 
 
@@ -3038,34 +3396,43 @@
             <em style="color: var(--purple); font-size: 14px;">„Когато границата между облекло, компютър и тяло се разтвори — техниката престава да бъде инструмент и става продължение на волята.“</em>
           </p>
 
-                    <div class="periferis-center-emblem-banner" id="periferis-live-banner" onclick="openLightbox('assets/periferis_product_logo_master.jpg', 'PERIFERIS® Device · TeKiFutorist Boots & SPWings')">
+                    <div class="periferis-center-emblem-banner" id="periferis-live-banner" onclick="openGalleryLightbox('periferis', 0)">
             <img src="assets/periferis_product_logo_master.jpg" alt="PERIFERIS Device Master Logo">
             <div id="cap-periferis-master" style="font-size: 12px; font-weight: 800; color: var(--gold); margin-top: 8px; letter-spacing: 1px;">✦ PERIFERIS® DEVICE · TEKIFUTORIST BOOTS (ВЛЯВО) &amp; SPW-3 WINGS (ВДЯСНО) ✦</div>
           </div>
           <!-- The Two Hardware Flagships side by side inside PERIFERIS -->
           <div class="subprojects-container">
             
-            <!-- Project II-A: TeKiFutorist Boots (Expanded) -->
+            <!-- Project II-A: TeKiFutorist Boots (Interactive Gallery) -->
             <div class="subproject-card subproject-boots">
               <div>
                 <div class="subproject-header">
                   <span class="subproject-title-text notranslate" id="title-boots" translate="no">👢 TeKiFutorist Boots</span>
                   <span class="subproject-badge badge-boots notranslate" translate="no">TFB-01 M-Frame</span>
                 </div>
-                
-                <div class="media-box" onclick="openLightbox('assets/tekifutorist_urban_elite_f2.jpg', 'TeKiFutorist Urban Elite F2 · Exploded View & Technical Architecture')">
-                  <img src="assets/tekifutorist_urban_elite_f2.jpg" alt="Urban Elite F2 Exploded Architecture" loading="lazy">
-                  <div class="media-caption-bar" id="cap-boots">Urban Elite F2 · Разглобен инженерен изглед</div>
-                </div>
 
-                <div class="thumb-grid-2">
-                  <div class="thumb-item" onclick="openLightbox('assets/tekifutorist_frame_system_blueprint.jpg', 'TeKiFutorist Frame System · Universal Modular Frame Blueprint')">
-                    <img src="assets/tekifutorist_frame_system_blueprint.jpg" alt="Modular Frame System Blueprint" loading="lazy">
-                    <div class="thumb-caption" id="thumb-cap-frame">M-Frame Blueprint</div>
+                <div class="dynkv-gallery dynkv-gallery-cyan" id="gallery-boots">
+                  <div class="gallery-stage" onclick="openCurrentInlineLightbox('boots')">
+                    <span class="gallery-counter-pill" id="boots-counter">1 / 3</span>
+                    <button type="button" class="gallery-zoom-pill" onclick="event.stopPropagation(); openCurrentInlineLightbox('boots')">⤢ Zoom</button>
+                    <button type="button" class="gallery-nav-btn prev" aria-label="Previous image" onclick="event.stopPropagation(); stepGallerySlide('boots', -1)">‹</button>
+                    <img id="boots-stage-img" src="assets/tekifutorist_urban_elite_f2.jpg" alt="TeKiFutorist Boots Gallery" loading="lazy">
+                    <button type="button" class="gallery-nav-btn next" aria-label="Next image" onclick="event.stopPropagation(); stepGallerySlide('boots', 1)">›</button>
                   </div>
-                  <div class="thumb-item" onclick="openLightbox('assets/tekifutorist_ecosystem_models.jpg', 'TeKiFutorist Ecosystem Models · Outdoor Pro, Sport, Urban, Kids')">
-                    <img src="assets/tekifutorist_ecosystem_models.jpg" alt="Ecosystem Models" loading="lazy">
-                    <div class="thumb-caption" id="thumb-cap-models">4-те Модела</div>
+                  <div class="gallery-caption-bar" id="boots-stage-caption">Urban Elite F2 · Разглобен инженерен изглед</div>
+                  <div class="gallery-filmstrip">
+                    <div class="gallery-thumb active" id="boots-thumb-0" onclick="selectGallerySlide('boots', 0)">
+                      <img src="assets/tekifutorist_urban_elite_f2.jpg" alt="Urban Elite F2 Exploded" loading="lazy">
+                      <div class="gallery-thumb-label" id="cap-boots">Urban Elite F2 · Разглобен инженерен изглед</div>
+                    </div>
+                    <div class="gallery-thumb" id="boots-thumb-1" onclick="selectGallerySlide('boots', 1)">
+                      <img src="assets/tekifutorist_frame_system_blueprint.jpg" alt="Modular Frame System Blueprint" loading="lazy">
+                      <div class="gallery-thumb-label" id="thumb-cap-frame">M-Frame Blueprint</div>
+                    </div>
+                    <div class="gallery-thumb" id="boots-thumb-2" onclick="selectGallerySlide('boots', 2)">
+                      <img src="assets/tekifutorist_ecosystem_models.jpg" alt="Ecosystem Models" loading="lazy">
+                      <div class="gallery-thumb-label" id="thumb-cap-models">4-те Модела</div>
+                    </div>
                   </div>
                 </div>
 
@@ -3087,23 +3454,28 @@
                   <span class="subproject-badge badge-spw notranslate" translate="no">DFM CAD Master</span>
                 </div>
 
-                <!-- Главната флагманска инфографика (БЕЗ ДУБЛИРАНЕ НА СНИМКАТА ОТ ХИРОТО) -->
-                <div class="media-box" onclick="openLightbox('assets/spw_master_technical_blueprint.jpg', 'SPW™ Smart Papilio Wing · Official Technical Specification Blueprint (98g, 5 Sapphire Blades 0.8mm, Docked / Handheld / Desktop 65°, Ti-6Al-4V, Qi2 Inductive Dock)')">
-                  <img src="assets/spw_master_technical_blueprint.jpg" alt="SPW Smart Papilio Wing Master Technical Blueprint" loading="lazy">
-                  <div class="media-caption-bar notranslate" id="cap-spw-master" translate="no">
-                    ✦ SPW™ Smart Papilio Wing · Master DFM Blueprint &amp; Technical Specifications ✦
+                <div class="dynkv-gallery dynkv-gallery-purple" id="gallery-spw">
+                  <div class="gallery-stage" onclick="openCurrentInlineLightbox('spw')">
+                    <span class="gallery-counter-pill" id="spw-counter">1 / 3</span>
+                    <button type="button" class="gallery-zoom-pill" onclick="event.stopPropagation(); openCurrentInlineLightbox('spw')">⤢ Zoom</button>
+                    <button type="button" class="gallery-nav-btn prev" aria-label="Previous image" onclick="event.stopPropagation(); stepGallerySlide('spw', -1)">‹</button>
+                    <img id="spw-stage-img" src="assets/spw_master_technical_blueprint.jpg" alt="Smart Papilio Wing Gallery" loading="lazy">
+                    <button type="button" class="gallery-nav-btn next" aria-label="Next image" onclick="event.stopPropagation(); stepGallerySlide('spw', 1)">›</button>
                   </div>
-                </div>
-
-                <!-- Допълващи технически чертежи -->
-                <div class="thumb-grid-2">
-                  <div class="thumb-item" onclick="openLightbox('assets/spw_efiryon_engine_master_schematic.jpg', 'EfiryoN Engine™ · SPW Full Engineering Schematic (Exploded View, Iris Sync Hinge, Qi2 Dual-Lock, Airflow Cooling, DYNKV Studio)')">
-                    <img src="assets/spw_efiryon_engine_master_schematic.jpg" alt="EfiryoN Engine SPW Master Engineering Schematic" loading="lazy">
-                    <div class="thumb-caption" id="thumb-cap-cutaway">EfiryoN Инженерен Разрез</div>
-                  </div>
-                  <div class="thumb-item" onclick="openLightbox('assets/spw6_production_cad_blueprint.jpg', 'SPW-6 Smart Papilio Wing · Production-Ready 3D CAD Topology &amp; Modular Ecosystem (Orthographic Views, TRL 5-6, DYNKV Studio)')">
-                    <img src="assets/spw6_production_cad_blueprint.jpg" alt="SPW-6 Production 3D CAD Topology Blueprint" loading="lazy">
-                    <div class="thumb-caption" id="thumb-cap-blueprint">SPW-6 CAD Топология &amp; Чертеж</div>
+                  <div class="gallery-caption-bar" id="spw-stage-caption">✦ SPW™ Smart Papilio Wing · Master DFM Blueprint &amp; Technical Specifications ✦</div>
+                  <div class="gallery-filmstrip">
+                    <div class="gallery-thumb active" id="spw-thumb-0" onclick="selectGallerySlide('spw', 0)">
+                      <img src="assets/spw_master_technical_blueprint.jpg" alt="SPW Master Technical Blueprint" loading="lazy">
+                      <div class="gallery-thumb-label notranslate" id="cap-spw-master" translate="no">✦ SPW™ Smart Papilio Wing · Master DFM Blueprint &amp; Technical Specifications ✦</div>
+                    </div>
+                    <div class="gallery-thumb" id="spw-thumb-1" onclick="selectGallerySlide('spw', 1)">
+                      <img src="assets/spw_efiryon_engine_master_schematic.jpg" alt="EfiryoN Engine SPW Master Engineering Schematic" loading="lazy">
+                      <div class="gallery-thumb-label" id="thumb-cap-cutaway">EfiryoN Инженерен Разрез</div>
+                    </div>
+                    <div class="gallery-thumb" id="spw-thumb-2" onclick="selectGallerySlide('spw', 2)">
+                      <img src="assets/spw6_production_cad_blueprint.jpg" alt="SPW-6 Production 3D CAD Topology Blueprint" loading="lazy">
+                      <div class="gallery-thumb-label" id="thumb-cap-blueprint">SPW-6 CAD Топология &amp; Чертеж</div>
+                    </div>
                   </div>
                 </div>
 
@@ -3204,36 +3576,56 @@
           </div>
 
           <div class="pillar-split-grid">
-            <!-- Left: Master Posters & Interactive Phone Switcher -->
-            <div>
-              <!-- Master Duet Poster -->
-              <div class="media-box" onclick="openLightbox('assets/shumo_duet_master_poster.jpg', 'SHUMo Lily & Mish Duet · Hear the World (Sound Is Alive)')">
-                <img src="assets/shumo_duet_master_poster.jpg" alt="SHUMo Duet Master Poster" loading="lazy">
-                <div class="media-caption-bar notranslate" id="cap-shumo-poster" translate="no">🌸 Lily & 🛡️ Mish · Дуетен флагмански постер</div>
+            <!-- Left: Unified 7-Slide SHUMo'Lily + Mish Visual Gallery -->
+            <div class="dynkv-gallery dynkv-gallery-gold" id="gallery-shumo">
+              <div style="font-size: 11px; font-weight: 700; color: var(--gold); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;" id="phone-switcher-label">
+                📱 Интерактивна галерия · Постер, UI екрани и 10-Screen Suite (кликни или плъзни):
               </div>
-
-              <!-- Interactive Mobile Phone Screen Switcher -->
-              <div class="shumo-phone-viewer">
-                <div style="font-size: 11px; font-weight: 700; color: var(--gold); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px;" id="phone-switcher-label">
-                  📱 Интерактивен преглед на екраните (кликни за смяна):
-                </div>
-                <div class="screen-tab-bar notranslate" translate="no">
-                  <button class="screen-btn active" onclick="switchPhoneScreen('home', this)">📱 Home</button>
-                  <button class="screen-btn" onclick="switchPhoneScreen('modes', this)">🎛️ Modes</button>
-                  <button class="screen-btn" onclick="switchPhoneScreen('radar', this)">📡 Radar</button>
-                  <button class="screen-btn" onclick="switchPhoneScreen('stats', this)">📊 Stats</button>
-                  <button class="screen-btn" onclick="switchPhoneScreen('settings', this)">⚙️ Settings</button>
-                </div>
-                <div class="active-screen-frame" onclick="openActivePhoneLightbox()">
-                  <img id="phone-screen-img" src="assets/shumo_ui_home.png" alt="SHUMo Phone UI" loading="lazy">
-                </div>
+              <div class="screen-tab-bar notranslate" translate="no" style="margin-bottom: 12px;">
+                <button type="button" class="screen-btn active" id="shumo-tab-0" onclick="selectGallerySlide('shumo', 0)">🌸 Poster</button>
+                <button type="button" class="screen-btn" id="shumo-tab-1" onclick="selectGallerySlide('shumo', 1)">📱 Home</button>
+                <button type="button" class="screen-btn" id="shumo-tab-2" onclick="selectGallerySlide('shumo', 2)">🎛️ Modes</button>
+                <button type="button" class="screen-btn" id="shumo-tab-3" onclick="selectGallerySlide('shumo', 3)">📡 Radar</button>
+                <button type="button" class="screen-btn" id="shumo-tab-4" onclick="selectGallerySlide('shumo', 4)">📊 Stats</button>
+                <button type="button" class="screen-btn" id="shumo-tab-5" onclick="selectGallerySlide('shumo', 5)">⚙️ Settings</button>
+                <button type="button" class="screen-btn" id="shumo-tab-6" onclick="selectGallerySlide('shumo', 6)">🛡️ Mish Suite</button>
               </div>
-
-              <!-- 10-Screen UI Suites Thumbnails -->
-              <div class="thumb-grid-2" style="grid-template-columns: 1fr;">
-                <div class="thumb-item" onclick="openLightbox('assets/shumo_mish_ui_suite.jpg', 'SHUMo Mish · Complete 10-Screen UI Suite (Cyan Theme)')">
-                  <img src="assets/shumo_mish_ui_suite.jpg" alt="Mish 10-Screen UI Suite" loading="lazy">
-                  <div class="thumb-caption notranslate" translate="no">Mish 10-Screen Suite</div>
+              <div class="gallery-stage shumo-stage" id="shumo-stage-box" onclick="openGalleryLightbox('shumo', currentGalleryIdx.shumo)">
+                <span class="gallery-counter-pill" id="shumo-counter">1 / 7</span>
+                <button type="button" class="gallery-zoom-pill" onclick="event.stopPropagation(); openGalleryLightbox('shumo', currentGalleryIdx.shumo)">⤢ Zoom</button>
+                <button type="button" class="gallery-nav-btn prev" aria-label="Previous image" onclick="event.stopPropagation(); stepGallerySlide('shumo', -1)">‹</button>
+                <img id="phone-screen-img" src="assets/shumo_duet_master_poster.jpg" alt="SHUMo'Lily + Mish Visual Gallery" loading="lazy">
+                <button type="button" class="gallery-nav-btn next" aria-label="Next image" onclick="event.stopPropagation(); stepGallerySlide('shumo', 1)">›</button>
+              </div>
+              <div class="gallery-caption-bar" id="cap-shumo-poster">🌸 Lily &amp; 🛡️ Mish · Дуетен флагмански постер</div>
+              <div class="gallery-filmstrip filmstrip-scroll" id="shumo-filmstrip">
+                <div class="gallery-thumb active" id="shumo-thumb-0" onclick="selectGallerySlide('shumo', 0)">
+                  <img src="assets/shumo_duet_master_poster.jpg" alt="SHUMo Duet Master Poster" loading="lazy">
+                  <div class="gallery-thumb-label">🌸 Master Poster</div>
+                </div>
+                <div class="gallery-thumb thumb-contain" id="shumo-thumb-1" onclick="selectGallerySlide('shumo', 1)">
+                  <img src="assets/shumo_ui_home.png" alt="SHUMo Home Screen" loading="lazy">
+                  <div class="gallery-thumb-label">📱 Home UI</div>
+                </div>
+                <div class="gallery-thumb thumb-contain" id="shumo-thumb-2" onclick="selectGallerySlide('shumo', 2)">
+                  <img src="assets/shumo_ui_modes.png" alt="SHUMo Modes Screen" loading="lazy">
+                  <div class="gallery-thumb-label">🎛️ Modes</div>
+                </div>
+                <div class="gallery-thumb thumb-contain" id="shumo-thumb-3" onclick="selectGallerySlide('shumo', 3)">
+                  <img src="assets/shumo_ui_radar.png" alt="SHUMo Radar Screen" loading="lazy">
+                  <div class="gallery-thumb-label">📡 Radar 360°</div>
+                </div>
+                <div class="gallery-thumb thumb-contain" id="shumo-thumb-4" onclick="selectGallerySlide('shumo', 4)">
+                  <img src="assets/shumo_ui_stats.png" alt="SHUMo Stats Screen" loading="lazy">
+                  <div class="gallery-thumb-label">📊 Stats</div>
+                </div>
+                <div class="gallery-thumb thumb-contain" id="shumo-thumb-5" onclick="selectGallerySlide('shumo', 5)">
+                  <img src="assets/shumo_ui_settings.png" alt="SHUMo Settings Screen" loading="lazy">
+                  <div class="gallery-thumb-label">⚙️ Settings</div>
+                </div>
+                <div class="gallery-thumb" id="shumo-thumb-6" onclick="selectGallerySlide('shumo', 6)">
+                  <img src="assets/shumo_mish_ui_suite.jpg" alt="SHUMo Mish 10-Screen Suite" loading="lazy">
+                  <div class="gallery-thumb-label">🛡️ Mish Suite</div>
                 </div>
               </div>
             </div>
@@ -3536,52 +3928,251 @@
     </div>
   </footer>
 
-  <!-- Lightbox Modal -->
+  <!-- Pro Lightbox Modal (Zoom, Arrow Navigation & Filmstrip) -->
   <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-    <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
-    <img id="lightbox-img" src="" alt="Full view" onclick="event.stopPropagation()">
+    <div class="lb-topbar" onclick="event.stopPropagation()">
+      <div class="lb-title-group">
+        <span id="lb-title" class="lb-title-pill">DYNKV Studio Gallery</span>
+        <span id="lb-counter" class="lb-counter-pill" style="display:none;">1 / 1</span>
+      </div>
+      <div class="lb-actions">
+        <button type="button" id="lb-zoom-btn" class="lb-action-btn" onclick="toggleLightboxZoom()">🔍 100%</button>
+        <button type="button" class="lightbox-close" style="position:static; font-size:32px; background:none; border:none;" onclick="closeLightbox()" aria-label="Close">&times;</button>
+      </div>
+    </div>
+    <button type="button" id="lb-prev" class="lb-nav-btn prev" style="display:none;" aria-label="Previous image" onclick="event.stopPropagation(); lbStep(-1)">‹</button>
+    <div id="lb-stage" class="lb-stage" onclick="event.stopPropagation()">
+      <img id="lightbox-img" src="" alt="Full view" onclick="event.stopPropagation(); toggleLightboxZoom()">
+    </div>
+    <button type="button" id="lb-next" class="lb-nav-btn next" style="display:none;" aria-label="Next image" onclick="event.stopPropagation(); lbStep(1)">›</button>
     <div id="lightbox-caption" class="lightbox-caption" onclick="event.stopPropagation()"></div>
+    <div id="lb-thumbs" class="lb-thumbs" onclick="event.stopPropagation()"></div>
   </div>
 
-
-
   <script>
-    // Lightbox logic
+    // Unified Galleries & Pro Lightbox Registry
+    const GALLERIES = {
+      periferis: {
+        title: 'PERIFERIS® Hardware & Kinematics',
+        slides: [
+          { src: 'assets/periferis_product_logo_master.jpg', caption: 'PERIFERIS® Device · TeKiFutorist Boots (Left) & Smart Papilio Wing (Right)' },
+          { src: 'assets/tekifutorist_urban_elite_f2.jpg', caption: 'TeKiFutorist Urban Elite F2 · Exploded View & Technical Architecture' },
+          { src: 'assets/tekifutorist_frame_system_blueprint.jpg', caption: 'TeKiFutorist Frame System · Universal Modular M-Frame Blueprint' },
+          { src: 'assets/tekifutorist_ecosystem_models.jpg', caption: 'TeKiFutorist Ecosystem Models · Outdoor Pro, Sport, Urban, Kids' },
+          { src: 'assets/spw_master_technical_blueprint.jpg', caption: 'SPW™ Smart Papilio Wing · Official Technical Specification Blueprint (98g, 5 Sapphire Blades 0.8mm, Docked / Handheld / Desktop 65°, Ti-6Al-4V, Qi2)' },
+          { src: 'assets/spw_efiryon_engine_master_schematic.jpg', caption: 'EfiryoN Engine™ · SPW Full Engineering Schematic (Exploded View, Iris Sync Hinge, Qi2 Dual-Lock, Airflow Cooling, DYNKV Studio)' },
+          { src: 'assets/spw6_production_cad_blueprint.jpg', caption: 'SPW-6 Smart Papilio Wing · Production-Ready 3D CAD Topology & Modular Ecosystem (TRL 5-6, DYNKV Studio)' }
+        ]
+      },
+      boots: {
+        album: 'periferis',
+        offset: 1,
+        slides: [
+          { src: 'assets/tekifutorist_urban_elite_f2.jpg', caption: 'TeKiFutorist Urban Elite F2 · Exploded View & Technical Architecture' },
+          { src: 'assets/tekifutorist_frame_system_blueprint.jpg', caption: 'TeKiFutorist Frame System · Universal Modular M-Frame Blueprint' },
+          { src: 'assets/tekifutorist_ecosystem_models.jpg', caption: 'TeKiFutorist Ecosystem Models · Outdoor Pro, Sport, Urban, Kids' }
+        ]
+      },
+      spw: {
+        album: 'periferis',
+        offset: 4,
+        slides: [
+          { src: 'assets/spw_master_technical_blueprint.jpg', caption: 'SPW™ Smart Papilio Wing · Master DFM Blueprint & Technical Specifications (98g, 5 Blades 0.8mm, Qi2)' },
+          { src: 'assets/spw_efiryon_engine_master_schematic.jpg', caption: 'EfiryoN Engine™ · SPW Full Engineering Schematic (Exploded View, Iris Sync Hinge, Qi2 Dual-Lock)' },
+          { src: 'assets/spw6_production_cad_blueprint.jpg', caption: 'SPW-6 Smart Papilio Wing · Production-Ready 3D CAD Topology & Modular Architecture' }
+        ]
+      },
+      shumo: {
+        title: "SHUMo'Lily + Mish · Audio & UI Showcase",
+        album: 'shumo',
+        offset: 0,
+        slides: [
+          { src: 'assets/shumo_duet_master_poster.jpg', caption: '🌸 SHUMo Lily & 🛡️ Mish Duet · Hear the World (Sound Is Alive)', portrait: false },
+          { src: 'assets/shumo_ui_home.png', caption: '📱 SHUMo Lily · Home Screen (Ambient Dial 72%, Ultra-Low Latency Sound Engine)', portrait: true },
+          { src: 'assets/shumo_ui_modes.png', caption: '🎛️ SHUMo Lily · Mod Select (V.bike, M.bike, Wind Filter, DSP Presets)', portrait: true },
+          { src: 'assets/shumo_ui_radar.png', caption: '📡 SHUMo Lily · Live Monitor (Directional 360° Radar & Acoustic Classifier)', portrait: true },
+          { src: 'assets/shumo_ui_stats.png', caption: '📊 SHUMo Lily · Stats & History (Acoustic Telemetry & Session Log)', portrait: true },
+          { src: 'assets/shumo_ui_settings.png', caption: '⚙️ SHUMo Lily · Settings & Privacy (100% Offline Sovereignty, Zero Storage)', portrait: true },
+          { src: 'assets/shumo_mish_ui_suite.jpg', caption: '🛡️ SHUMo Mish · Complete 10-Screen UI Suite (Cyan Theme)', portrait: false }
+        ]
+      }
+    };
+
+    const currentGalleryIdx = { boots: 0, spw: 0, shumo: 0 };
+    let activeLbKey = null;
+    let activeLbIndex = 0;
+
+    function selectGallerySlide(key, idx) {
+      const cfg = GALLERIES[key];
+      if (!cfg || !cfg.slides.length) return;
+      const n = cfg.slides.length;
+      const norm = ((idx % n) + n) % n;
+      currentGalleryIdx[key] = norm;
+      const slide = cfg.slides[norm];
+
+      if (key === 'boots') {
+        const capIds = ['cap-boots', 'thumb-cap-frame', 'thumb-cap-models'];
+        const liveCap = (document.getElementById(capIds[norm]) || {}).textContent || slide.caption;
+        document.getElementById('boots-stage-img').src = slide.src;
+        document.getElementById('boots-counter').textContent = `${norm + 1} / ${n}`;
+        document.getElementById('boots-stage-caption').textContent = liveCap;
+        for (let i = 0; i < n; i++) {
+          const th = document.getElementById(`boots-thumb-${i}`);
+          if (th) th.classList.toggle('active', i === norm);
+        }
+      } else if (key === 'spw') {
+        const capIds = ['cap-spw-master', 'thumb-cap-cutaway', 'thumb-cap-blueprint'];
+        const liveCap = (document.getElementById(capIds[norm]) || {}).textContent || slide.caption;
+        document.getElementById('spw-stage-img').src = slide.src;
+        document.getElementById('spw-counter').textContent = `${norm + 1} / ${n}`;
+        document.getElementById('spw-stage-caption').textContent = liveCap;
+        for (let i = 0; i < n; i++) {
+          const th = document.getElementById(`spw-thumb-${i}`);
+          if (th) th.classList.toggle('active', i === norm);
+        }
+      } else if (key === 'shumo') {
+        const imgEl = document.getElementById('phone-screen-img');
+        const stageEl = document.getElementById('shumo-stage-box');
+        if (imgEl) imgEl.src = slide.src;
+        if (stageEl) stageEl.classList.toggle('is-portrait', !!slide.portrait);
+        document.getElementById('shumo-counter').textContent = `${norm + 1} / ${n}`;
+        document.getElementById('cap-shumo-poster').textContent = slide.caption;
+        for (let i = 0; i < n; i++) {
+          const th = document.getElementById(`shumo-thumb-${i}`);
+          const tab = document.getElementById(`shumo-tab-${i}`);
+          if (th) th.classList.toggle('active', i === norm);
+          if (tab) tab.classList.toggle('active', i === norm);
+        }
+      }
+    }
+
+    function stepGallerySlide(key, delta) {
+      selectGallerySlide(key, (currentGalleryIdx[key] || 0) + delta);
+    }
+
+    function openCurrentInlineLightbox(inlineKey) {
+      const cfg = GALLERIES[inlineKey];
+      const idx = (currentGalleryIdx[inlineKey] || 0) + (cfg.offset || 0);
+      openGalleryLightbox(cfg.album || inlineKey, idx);
+    }
+
+    function _renderLightboxSlide() {
+      const alb = GALLERIES[activeLbKey];
+      const slide = alb.slides[activeLbIndex];
+      const total = alb.slides.length;
+      document.getElementById('lightbox-img').src = slide.src;
+      document.getElementById('lightbox-caption').textContent = slide.caption;
+      document.getElementById('lb-title').textContent = alb.title || 'DYNKV Studio Gallery';
+      const cnt = document.getElementById('lb-counter');
+      cnt.textContent = `${activeLbIndex + 1} / ${total}`;
+      cnt.style.display = 'inline-block';
+      document.getElementById('lb-prev').style.display = total > 1 ? 'flex' : 'none';
+      document.getElementById('lb-next').style.display = total > 1 ? 'flex' : 'none';
+      const st = document.getElementById('lb-stage');
+      st.classList.remove('zoomed');
+      st.scrollTop = 0;
+      st.scrollLeft = 0;
+      document.getElementById('lb-zoom-btn').textContent = '🔍 100%';
+      const thumbsWrap = document.getElementById('lb-thumbs');
+      thumbsWrap.querySelectorAll('.lb-thumb-btn').forEach((b, i) => b.classList.toggle('active', i === activeLbIndex));
+      const activeThumb = thumbsWrap.children[activeLbIndex];
+      if (activeThumb && activeThumb.scrollIntoView) activeThumb.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function openGalleryLightbox(galleryKey, startIdx = 0) {
+      const alb = GALLERIES[galleryKey];
+      if (!alb) return;
+      activeLbKey = galleryKey;
+      const n = alb.slides.length;
+      activeLbIndex = ((startIdx % n) + n) % n;
+      const thumbsWrap = document.getElementById('lb-thumbs');
+      thumbsWrap.innerHTML = '';
+      alb.slides.forEach((s, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'lb-thumb-btn' + (idx === activeLbIndex ? ' active' : '');
+        btn.innerHTML = `<img src="${s.src}" alt="" loading="lazy">`;
+        btn.onclick = () => { activeLbIndex = idx; _renderLightboxSlide(); };
+        thumbsWrap.appendChild(btn);
+      });
+      thumbsWrap.style.display = n > 1 ? 'flex' : 'none';
+      _renderLightboxSlide();
+      document.getElementById('lightbox').classList.add('active');
+    }
+
+    function lbStep(delta) {
+      if (!activeLbKey) return;
+      const n = GALLERIES[activeLbKey].slides.length;
+      activeLbIndex = ((activeLbIndex + delta) % n + n) % n;
+      _renderLightboxSlide();
+    }
+
+    function toggleLightboxZoom() {
+      const st = document.getElementById('lb-stage');
+      const zoomed = st.classList.toggle('zoomed');
+      document.getElementById('lb-zoom-btn').textContent = zoomed ? '🔍 145%' : '🔍 100%';
+      if (!zoomed) { st.scrollTop = 0; st.scrollLeft = 0; }
+    }
+
+    // Backwards-compatible single-image Lightbox
     function openLightbox(src, caption) {
+      activeLbKey = null;
       document.getElementById('lightbox-img').src = src;
       document.getElementById('lightbox-caption').textContent = caption;
+      document.getElementById('lb-title').textContent = 'DYNKV Studio Visual Inspection';
+      document.getElementById('lb-counter').style.display = 'none';
+      document.getElementById('lb-prev').style.display = 'none';
+      document.getElementById('lb-next').style.display = 'none';
+      document.getElementById('lb-thumbs').style.display = 'none';
+      const st = document.getElementById('lb-stage');
+      st.classList.remove('zoomed');
+      document.getElementById('lb-zoom-btn').textContent = '🔍 100%';
       document.getElementById('lightbox').classList.add('active');
     }
 
     function closeLightbox() {
       document.getElementById('lightbox').classList.remove('active');
+      document.getElementById('lb-stage').classList.remove('zoomed');
     }
 
     document.addEventListener('keydown', function(e) {
+      const lb = document.getElementById('lightbox');
+      if (!lb || !lb.classList.contains('active')) return;
       if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowRight') lbStep(1);
+      else if (e.key === 'ArrowLeft') lbStep(-1);
     });
 
-    // Mobile Phone Screen Switcher in SHUMo column
-    const phoneScreens = {
-      home: { src: 'assets/shumo_ui_home.png', caption: '🌸 SHUMo Lily · Home Screen (Ambient Dial 72%, 18ms latency, Bluetooth sync)' },
-      modes: { src: 'assets/shumo_ui_modes.png', caption: '🎛️ SHUMo Lily · Mod Select (VeloBike, Wind Filter, DSP Presets)' },
-      radar: { src: 'assets/shumo_ui_radar.png', caption: '📡 SHUMo Lily · Live Monitor (Directional 360° Radar & Sound Classifier)' },
-      stats: { src: 'assets/shumo_ui_stats.png', caption: '📊 SHUMo Lily · Stats & History (Guardian Reflex Report)' },
-      settings: { src: 'assets/shumo_ui_settings.png', caption: '⚙️ SHUMo Lily · Settings & Privacy (Zero Internet, Zero Storage, Complete Sovereignty)' }
-    };
-    let currentScreenKey = 'home';
+    // Touch swipe support on Lightbox & SHUMo/Boots/SPW stages
+    (function attachSwipeHandlers() {
+      function bindSwipe(el, onLeft, onRight) {
+        if (!el) return;
+        let sx = 0, sy = 0;
+        el.addEventListener('touchstart', (e) => {
+          if (e.touches.length === 1) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }
+        }, { passive: true });
+        el.addEventListener('touchend', (e) => {
+          if (e.changedTouches.length !== 1) return;
+          const dx = e.changedTouches[0].clientX - sx;
+          const dy = e.changedTouches[0].clientY - sy;
+          if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+            if (dx < 0) onLeft(); else onRight();
+          }
+        }, { passive: true });
+      }
+      bindSwipe(document.getElementById('lb-stage'), () => lbStep(1), () => lbStep(-1));
+      bindSwipe(document.querySelector('#gallery-boots .gallery-stage'), () => stepGallerySlide('boots', 1), () => stepGallerySlide('boots', -1));
+      bindSwipe(document.querySelector('#gallery-spw .gallery-stage'), () => stepGallerySlide('spw', 1), () => stepGallerySlide('spw', -1));
+      bindSwipe(document.getElementById('shumo-stage-box'), () => stepGallerySlide('shumo', 1), () => stepGallerySlide('shumo', -1));
+    })();
 
-    function switchPhoneScreen(key, btn) {
-      currentScreenKey = key;
-      document.getElementById('phone-screen-img').src = phoneScreens[key].src;
-      const allBtns = document.querySelectorAll('.screen-btn');
-      allBtns.forEach(b => b.classList.remove('active'));
-      if (btn) btn.classList.add('active');
+    // Backwards-compatible aliases
+    const phoneKeyToIdx = { home: 1, modes: 2, radar: 3, stats: 4, settings: 5 };
+    function switchPhoneScreen(key) {
+      selectGallerySlide('shumo', phoneKeyToIdx[key] ?? 1);
     }
-
     function openActivePhoneLightbox() {
-      const data = phoneScreens[currentScreenKey];
-      openLightbox(data.src, data.caption);
+      openGalleryLightbox('shumo', currentGalleryIdx.shumo || 0);
     }
 
     // =========================================================
@@ -4197,6 +4788,11 @@
         const id = key.replace(/([A-Z])/g, "-$1").toLowerCase();
         const el = document.getElementById(id);
         if (el) el.innerHTML = data[key];
+      }
+      if (typeof selectGallerySlide === 'function') {
+        selectGallerySlide('boots', currentGalleryIdx.boots || 0);
+        selectGallerySlide('spw', currentGalleryIdx.spw || 0);
+        if ((currentGalleryIdx.shumo || 0) > 0) selectGallerySlide('shumo', currentGalleryIdx.shumo);
       }
       try { sessionStorage.setItem('dynkv_lang_en_default', lang); } catch(err) {}
       try { localStorage.setItem('dynkv_lang_v3_en', lang); } catch(err) {}
