@@ -1,0 +1,150 @@
+﻿{
+    "schema":  "EFIRION-MICRO-CNN-V1-BENCHMARK",
+    "model_name":  "EfiryoN Micro-CNN v1.0",
+    "studio":  "DYNKV Studio · Helsinki, Finland",
+    "portal":  "https://dynkv.com",
+    "closed_source":  true,
+    "zero_internet":  true,
+    "classes":  [
+                    "SPEECH",
+                    "HELP_SHOUT",
+                    "BABY_CRY",
+                    "DOG_BARK",
+                    "PET_CAT",
+                    "WILDLIFE_FOREST",
+                    "ALARM",
+                    "HORN",
+                    "TIRE_SCREECH",
+                    "EV_APPROACH",
+                    "VEHICLE",
+                    "MOTORCYCLE",
+                    "IMPACT",
+                    "FOOTSTEPS",
+                    "WIND",
+                    "NATURE",
+                    "HVAC",
+                    "MUSIC"
+                ],
+    "num_classes":  18,
+    "parameters":  37458,
+    "bin_size_bytes":  148700,
+    "bin_size_kb":  145.21,
+    "dataset_total_samples":  21600,
+    "training_seconds":  40.71,
+    "total_pipeline_seconds":  67.79,
+    "best_val_accuracy":  0.9977,
+    "test_accuracy":  0.9949,
+    "test_macro_f1":  0.9949,
+    "latency_gpu_ms":  1.36,
+    "latency_cpu_ms":  1.208,
+    "per_class":  {
+                      "SPEECH":  {
+                                     "precision":  1.0,
+                                     "recall":  0.9917,
+                                     "f1":  0.9958,
+                                     "support":  120
+                                 },
+                      "HELP_SHOUT":  {
+                                         "precision":  0.9835,
+                                         "recall":  0.9917,
+                                         "f1":  0.9876,
+                                         "support":  120
+                                     },
+                      "BABY_CRY":  {
+                                       "precision":  1.0,
+                                       "recall":  1.0,
+                                       "f1":  1.0,
+                                       "support":  120
+                                   },
+                      "DOG_BARK":  {
+                                       "precision":  0.9916,
+                                       "recall":  0.9833,
+                                       "f1":  0.9874,
+                                       "support":  120
+                                   },
+                      "PET_CAT":  {
+                                      "precision":  1.0,
+                                      "recall":  1.0,
+                                      "f1":  1.0,
+                                      "support":  120
+                                  },
+                      "WILDLIFE_FOREST":  {
+                                              "precision":  1.0,
+                                              "recall":  1.0,
+                                              "f1":  1.0,
+                                              "support":  120
+                                          },
+                      "ALARM":  {
+                                    "precision":  1.0,
+                                    "recall":  1.0,
+                                    "f1":  1.0,
+                                    "support":  120
+                                },
+                      "HORN":  {
+                                   "precision":  0.9917,
+                                   "recall":  1.0,
+                                   "f1":  0.9959,
+                                   "support":  120
+                               },
+                      "TIRE_SCREECH":  {
+                                           "precision":  1.0,
+                                           "recall":  1.0,
+                                           "f1":  1.0,
+                                           "support":  120
+                                       },
+                      "EV_APPROACH":  {
+                                          "precision":  1.0,
+                                          "recall":  1.0,
+                                          "f1":  1.0,
+                                          "support":  120
+                                      },
+                      "VEHICLE":  {
+                                      "precision":  0.9756,
+                                      "recall":  1.0,
+                                      "f1":  0.9877,
+                                      "support":  120
+                                  },
+                      "MOTORCYCLE":  {
+                                         "precision":  1.0,
+                                         "recall":  0.975,
+                                         "f1":  0.9873,
+                                         "support":  120
+                                     },
+                      "IMPACT":  {
+                                     "precision":  1.0,
+                                     "recall":  1.0,
+                                     "f1":  1.0,
+                                     "support":  120
+                                 },
+                      "FOOTSTEPS":  {
+                                        "precision":  1.0,
+                                        "recall":  1.0,
+                                        "f1":  1.0,
+                                        "support":  120
+                                    },
+                      "WIND":  {
+                                   "precision":  0.9754,
+                                   "recall":  0.9917,
+                                   "f1":  0.9835,
+                                   "support":  120
+                               },
+                      "NATURE":  {
+                                     "precision":  1.0,
+                                     "recall":  1.0,
+                                     "f1":  1.0,
+                                     "support":  120
+                                 },
+                      "HVAC":  {
+                                   "precision":  0.9916,
+                                   "recall":  0.9833,
+                                   "f1":  0.9874,
+                                   "support":  120
+                               },
+                      "MUSIC":  {
+                                    "precision":  1.0,
+                                    "recall":  0.9917,
+                                    "f1":  0.9958,
+                                    "support":  120
+                                }
+                  }
+}
