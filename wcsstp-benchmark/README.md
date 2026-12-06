@@ -16,7 +16,7 @@ This repository directory hosts our cryptographically verifiable benchmark repor
 
 * **Step 0 — Public Self-Test (No Contract Required):**
   * **Live 250-Call Interactive Demo & FIPS 180-4 SHA-512 Receipt Verifier:** [https://dynkv.com/#wcsstp-live-demo](https://dynkv.com/#wcsstp-live-demo)
-  * **Audited Public Benchmark Reports:** Inspect the three verified JSON dossiers below.
+  * **Audited Public Benchmark Reports:** Inspect the two verified JSON dossiers below.
 * **Step 1 — Controlled Free Evaluation Pilot (Mutual NDA Required):**
   * Hard-capped live evaluation tailored to organization scale (**`5,000–10,000` probes** for standard evaluations; up to **`100,000`** non-blocking Sandbox + `SHADOW_OBSERVE` probes for qualified banking and eID institutions), with zero source disclosure.
   * To initiate Step 1 under Mutual NDA, contact `contact@dynkv.com`.
@@ -30,11 +30,7 @@ This repository directory hosts our cryptographically verifiable benchmark repor
    - `100.0%` Class C Bot & AI Agent Interception (`6,666 / 6,666` caught)
    - `8 / 8 (100.0%)` Frontier Curve Evasion Defense
    - `0.48 ms` Mean Latency · `2,063.5 req/s` · `Zero-PII`
-2. **GDCiP TURBO v6.0 (Cryptographic Transport Core):** [`./GDCIP_TURBO_V6_BENCHMARK.json`](./GDCIP_TURBO_V6_BENCHMARK.json)
-   - `200,000` longevity messages & `50,000` stress messages with **`0` errors**
-   - `160.2 MB/s` decryption / `148.0 MB/s` encryption throughput
-   - `16` parallel sessions in `0.87 ms` · `1,000` key rotations with `0` errors
-3. **EfirioN Micro-CNN v1.0 (Offline Acoustic Safety DSP):** [`./EFIRION_MICRO_CNN_V1_BENCHMARK.json`](./EFIRION_MICRO_CNN_V1_BENCHMARK.json)
+2. **EfirioN Micro-CNN v1.0 (Offline Acoustic Safety DSP):** [`./EFIRION_MICRO_CNN_V1_BENCHMARK.json`](./EFIRION_MICRO_CNN_V1_BENCHMARK.json)
    - `99.49%` Test Accuracy & Macro F1 across `21,600` audio samples (`18` safety classes)
    - `100.0%` F1 on critical hazards (`ALARM`, `TIRE_SCREECH`, `EV_APPROACH`, `BABY_CRY`)
    - `145.21 KB` (`37,458` parameters) · `1.21 ms` CPU latency · `100%` Offline (Zero Internet)
