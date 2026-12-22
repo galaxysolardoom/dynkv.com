@@ -35,7 +35,7 @@
   <link rel="icon" href="assets/dynkv_official_master_logo.jpg" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Shippori+Mincho:wght@500;700&family=Space+Grotesk:wght@500;700;800&family=Yuji+Syuku&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #04060a;
@@ -310,24 +310,47 @@
       50% { opacity: 0.4; transform: scale(0.85); }
     }
 
-    /* Single-Line Autumn Yellow Haiku */
+    /* Winter Haiku Banner (Scandic Ice-Blue Almost White · BG/EN + Japanese Calligraphy) */
     .haiku-banner {
       margin: 30px auto 60px auto;
       max-width: 1200px;
-      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 50%, #d97706 100%);
-      color: #06090e;
+      background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 48%, #f8fafc 100%);
+      color: #0c1b2a;
       border-radius: 16px;
-      padding: 14px 28px;
-      box-shadow: 0 10px 35px var(--gold-glow);
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 700; font-size: 15px; letter-spacing: 0.4px;
-      border: 1px solid rgba(255, 255, 255, 0.5);
+      padding: 16px 28px;
+      box-shadow: 0 12px 36px rgba(186, 230, 253, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+      text-align: center;
+      font-weight: 700; font-size: 15px; letter-spacing: 0.35px;
+      border: 1px solid rgba(186, 230, 253, 0.85);
+    }
+    .haiku-primary-row {
+      display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
+      gap: 8px 12px; max-width: 100%;
     }
     .haiku-text-line {
-      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      white-space: normal; line-height: 1.5; color: #0c1b2a;
     }
     .haiku-author-inline {
-      margin-left: 12px; font-weight: 800; opacity: 0.85; white-space: nowrap;
+      font-weight: 800; color: #1e3a5f; opacity: 0.92; white-space: nowrap;
+    }
+    .haiku-jp-row {
+      width: 100%;
+      padding-top: 8px;
+      border-top: 1px solid rgba(14, 116, 144, 0.16);
+      font-family: 'Yuji Syuku', 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+      font-size: 17px;
+      font-weight: 400;
+      letter-spacing: 1.5px;
+      line-height: 1.55;
+      color: #0f2942;
+    }
+    .haiku-jp-author {
+      margin-left: 10px;
+      font-size: 14.5px;
+      color: #1e40af;
+      opacity: 0.85;
+      white-space: nowrap;
     }
 
     /* =========================================================
@@ -1482,8 +1505,9 @@
       .hero-title { font-size: clamp(26px, 6vw, 34px); letter-spacing: 2px; }
       .hero-emblem-box { width: clamp(180px, 35vw, 230px); height: clamp(180px, 35vw, 230px); }
       .hero-side-img { aspect-ratio: 16 / 10; height: auto; }
-      .haiku-banner { padding: 14px 18px; font-size: 13px; margin: 24px auto 40px auto; }
+      .haiku-banner { padding: 14px 18px; font-size: 13.5px; margin: 24px auto 40px auto; }
       .haiku-text-line { white-space: normal; }
+      .haiku-jp-row { font-size: 15px; letter-spacing: 1px; }
       .pillar-full-card { padding: clamp(18px, 4vw, 28px) clamp(14px, 3vw, 20px); border-radius: 18px; }
       .pillar-heading { font-size: 24px; }
       .manifesto-monumental-quote { font-size: clamp(19px, 4.5vw, 24px); line-height: 1.4; }
@@ -2856,7 +2880,11 @@
       }
       .haiku-banner {
         padding: 12px 14px !important;
-        font-size: 12px !important;
+        font-size: 12.5px !important;
+      }
+      .haiku-jp-row {
+        font-size: 14px !important;
+        letter-spacing: 0.7px !important;
       }
       .cockpit-modal-card {
         width: calc(100vw - 20px) !important;
@@ -3190,7 +3218,7 @@
       </a>
       <div class="nav-right">
         <div class="nav-links" id="main-nav-links">
-          <a href="#haiku" id="link-haiku" onclick="closeMobileNav()">🍂 Seasonal Haiku</a>
+          <a href="#haiku" id="link-haiku" onclick="closeMobileNav()">❄️ Winter Haiku</a>
           <a href="#gatanka" id="link-gatanka" class="notranslate" translate="no" onclick="closeMobileNav()">GATANKA</a>
           <a href="#periferis" id="link-periferis" class="notranslate" translate="no" onclick="closeMobileNav()">PERIFERIS</a>
           <a href="#shumo" id="link-shumo" class="notranslate" translate="no" onclick="closeMobileNav()">SHUMo'Lily</a>
@@ -3345,15 +3373,20 @@
 
     </div>
 
-    <!-- Seasonal Haiku Banner (Single Line · Autumn Yellow) -->
+    <!-- Winter Haiku Banner (Scandic Ice-Blue Almost White · Deng Zhi · BG/EN + Japanese Calligraphy) -->
     <div class="haiku-banner" id="haiku">
-      <span class="haiku-season-tag" id="haiku-season-tag" style="background: rgba(6, 9, 14, 0.88); color: #fbbf24; padding: 4px 12px; border-radius: 20px; font-size: 11.5px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; margin-right: 14px; display: inline-flex; align-items: center; gap: 4px; border: 1px solid rgba(251, 191, 36, 0.45); flex-shrink: 0;">
-        🍂 ХАЙКО ЗА СЕЗОНА
-      </span>
-      <span class="haiku-text-line" id="haiku-text">
-        „Шумолят листа, Земята чака · Коприна вятъра пренася · Златисто одеяло й поднася.“
-      </span>
-      <span class="haiku-author-inline" id="haiku-author">— Хайко за сезона · DYNKV Studio</span>
+      <div class="haiku-primary-row">
+        <span class="haiku-season-tag" id="haiku-season-tag" style="background: rgba(12, 27, 42, 0.9); color: #bae6fd; padding: 4px 12px; border-radius: 20px; font-size: 11.5px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; display: inline-flex; align-items: center; gap: 5px; border: 1px solid rgba(125, 211, 252, 0.5); flex-shrink: 0;">
+          ❄️ ЗИМНО ХАЙКО · ДЪНК ЖЪ
+        </span>
+        <span class="haiku-text-line" id="haiku-text">
+          „Сноп от мраморната светлина се отразява · Значи Земята вече с шапка бяла · Чиста, топла, преуспяла.“
+        </span>
+        <span class="haiku-author-inline" id="haiku-author">— Дънк Жъ · DYNKV Studio</span>
+      </div>
+      <div class="haiku-jp-row notranslate" translate="no" lang="ja">
+        「大理石の光が映え · 大地は白き帽子をまとい · 清く、温かく、栄えゆく」<span class="haiku-jp-author">— ダン・ジー</span>
+      </div>
     </div>
 
     <!-- =========================================================
@@ -4820,8 +4853,8 @@
     // =========================================================
     const i18n = {
       bg: {
-        linkHaiku: "🍂 Хайко за сезона",
-        haikuSeasonTag: "🍂 ХАЙКО ЗА СЕЗОНА",
+        linkHaiku: "❄️ Зимно хайко",
+        haikuSeasonTag: "❄️ ЗИМНО ХАЙКО · ДЪНК ЖЪ",
         linkManifesto: "Манифест",
         bmBadge: "КИБЕРСИГУРНОСТ И РЕГУЛАТОРЕН ОДИТ",
         bmHeading: "⚖️ Сравнителен Анализ: Защо Съществуващите Решения се Провалиха",
@@ -4880,8 +4913,8 @@
         quoteText: "„Човекът не е създаден да прекарва съществуването си прегърбен над <span class=\"quote-highlight\">светещ стъклен правоъгълник</span>.“",
         contextText: "Когато си живял десетилетия в пряк досег с първичните стихии — огъня, суровите планински висини, морските дълбини и строгата вътрешна дисциплина — разбираш, че технологията не бива да затваря човека в илюзия. В <strong>DYNKV Studio</strong> създаваме суверенни хардуерни платформи и биомеханика, които освобождават тялото и превръщат техниката в <strong>продължение на живата човешка воля</strong>.",
 
-        haikuText: "„Шумолят листа, Земята чака · Коприна вятъра пренася · Златисто одеяло й поднася.“",
-        haikuAuthor: "— Хайко за сезона · DYNKV Studio",
+        haikuText: "„Сноп от мраморната светлина се отразява · Значи Земята вече с шапка бяла · Чиста, топла, преуспяла.“",
+        haikuAuthor: "— Дънк Жъ · DYNKV Studio",
 
         sectionBadge: "✦ ТРИТЕ СТЪЛБА НА D.Y.N.K.V. STUDIO ✦",
         sectionTitle: "The Three Sovereign Pillars",
@@ -5064,8 +5097,8 @@
         footerCopy: "© 2026 DYNKV Studio · Helsinki, Finland · Всички права запазени."
       },
       en: {
-        linkHaiku: "🍂 Seasonal Haiku",
-        haikuSeasonTag: "🍂 SEASONAL HAIKU",
+        linkHaiku: "❄️ Winter Haiku",
+        haikuSeasonTag: "❄️ WINTER HAIKU · DENG ZHI",
         linkManifesto: "Manifesto",
         bmBadge: "CYBERSECURITY & REGULATORY AUDIT",
         bmHeading: "⚖️ Comparative Analysis: Why Legacy Solutions Failed",
@@ -5124,8 +5157,8 @@
         quoteText: "“Human beings were not created to spend their existence hunched over a <span class=\"quote-highlight\">glowing glass rectangle</span>.”",
         contextText: "When you have lived for decades in direct communion with primal elements — raw flame, rugged mountain heights, oceanic depths, and unyielding discipline — you realize that technology must never cage human life in passive consumption. At <strong>DYNKV Studio</strong>, we architect sovereign wearable hardware and bionics that liberate the human body, turning engineering into a <strong>direct extension of living will</strong>.",
 
-        haikuText: "“Leaves rustle low, the Earth awaits · Silk carried on the autumn wind · A golden blanket gently lays.”",
-        haikuAuthor: "— Seasonal Haiku · DYNKV Studio",
+        haikuText: "“A beam of marble light reflects · So Earth now wears a cap of white · Pure, warm, and thriving.”",
+        haikuAuthor: "— Deng Zhi · DYNKV Studio",
 
         sectionBadge: "✦ THREE PILLARS OF D.Y.N.K.V. STUDIO ✦",
         sectionTitle: "The Three Sovereign Pillars",
