@@ -428,9 +428,13 @@
     /* 2-Column Grid inside a full Pillar */
     .pillar-split-grid {
       display: grid;
-      grid-template-columns: 1fr 1.15fr;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
       gap: 36px;
       align-items: start;
+    }
+    .pillar-split-grid > * {
+      min-width: 0;
+      max-width: 100%;
     }
 
     /* Media Box */
@@ -903,6 +907,8 @@
        ========================================================= */
     .dynkv-gallery {
       margin-bottom: 18px;
+      min-width: 0;
+      max-width: 100%;
     }
     .gallery-stage {
       position: relative;
@@ -1040,6 +1046,7 @@
     .gallery-filmstrip.filmstrip-scroll {
       display: flex;
       gap: 10px;
+      max-width: 100%;
       overflow-x: auto;
       padding-bottom: 6px;
       scroll-snap-type: x mandatory;
@@ -1394,7 +1401,7 @@
       .hero-triptych { flex-direction: column; gap: 24px; }
       .hero-center-box { order: -1; margin-bottom: 10px; }
       .hero-side-card { max-width: 580px; width: 100%; }
-      .pillar-split-grid { grid-template-columns: 1fr; }
+      .pillar-split-grid { grid-template-columns: minmax(0, 1fr); }
     }
 
     /* Tablets & iPad (769px to 1024px) */
