@@ -3205,9 +3205,283 @@
       }
     }
 
+    /* =========================================================
+       SCANDIC CHRISTMAS 2026–2027 THEME (AUTO-ACTIVE UNTIL 14.01.2027)
+       Interactive Connected Crystalline Snowflake Background Network
+       ========================================================= */
+    #xmas-snow-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+      display: none;
+    }
+    html.xmas-2026 #xmas-snow-canvas {
+      display: block;
+    }
+    main.container,
+    footer {
+      position: relative;
+      z-index: 1;
+    }
+    html.xmas-2026 {
+      --bg: #030812;
+      --bg-card: rgba(7, 15, 30, 0.78);
+      --bg-card-hover: rgba(11, 22, 42, 0.90);
+      --border-cyan: rgba(125, 211, 252, 0.42);
+    }
+    html.xmas-2026 body {
+      background-color: #030812;
+      background-image:
+        radial-gradient(circle at 14% 6%, rgba(125, 211, 252, 0.16) 0%, transparent 46%),
+        radial-gradient(circle at 86% 10%, rgba(16, 185, 129, 0.13) 0%, transparent 48%),
+        radial-gradient(circle at 50% 42%, rgba(251, 191, 36, 0.08) 0%, transparent 56%),
+        radial-gradient(circle at 82% 76%, rgba(225, 29, 72, 0.065) 0%, transparent 45%),
+        radial-gradient(circle at 18% 84%, rgba(186, 230, 253, 0.11) 0%, transparent 50%);
+    }
+    html.xmas-2026 .nav-inner {
+      position: relative;
+      background: rgba(5, 12, 24, 0.86);
+      border-color: rgba(186, 230, 253, 0.42);
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.72), 0 0 24px rgba(125, 211, 252, 0.16), inset 0 1px 0 rgba(240, 249, 255, 0.25);
+    }
+    html.xmas-2026 .nav-inner::before {
+      content: "";
+      position: absolute;
+      top: -1px;
+      left: 36px;
+      right: 36px;
+      height: 2px;
+      border-radius: 999px;
+      background: repeating-linear-gradient(
+        90deg,
+        rgba(253, 230, 138, 0.85) 0px, rgba(253, 230, 138, 0.85) 6px,
+        transparent 6px, transparent 22px,
+        rgba(186, 230, 253, 0.85) 22px, rgba(186, 230, 253, 0.85) 28px,
+        transparent 28px, transparent 44px,
+        rgba(52, 211, 153, 0.75) 44px, rgba(52, 211, 153, 0.75) 50px,
+        transparent 50px, transparent 66px,
+        rgba(251, 113, 133, 0.7) 66px, rgba(251, 113, 133, 0.7) 72px,
+        transparent 72px, transparent 88px
+      );
+      opacity: 0.78;
+      pointer-events: none;
+      animation: xmasGarlandGlow 4.5s ease-in-out infinite alternate;
+    }
+    @keyframes xmasGarlandGlow {
+      0% { opacity: 0.48; filter: brightness(0.95); }
+      100% { opacity: 0.92; filter: brightness(1.25); }
+    }
+    html.xmas-2026 .pillar-full-card,
+    html.xmas-2026 .trilogy-logo-card,
+    html.xmas-2026 .hero-side-card {
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55), 0 0 22px rgba(186, 230, 253, 0.08);
+    }
+    .xmas-greeting-pill {
+      display: none;
+      margin-top: 12px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(240, 249, 255, 0.14) 0%, rgba(16, 185, 129, 0.14) 52%, rgba(251, 191, 36, 0.16) 100%);
+      border: 1px solid rgba(186, 230, 253, 0.45);
+      color: #e0f2fe;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      box-shadow: 0 6px 22px rgba(125, 211, 252, 0.14);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    html.xmas-2026 .xmas-greeting-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    #xmas-snow-toggle {
+      display: none;
+      position: fixed;
+      left: 16px;
+      bottom: 16px;
+      z-index: 95;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: rgba(6, 14, 28, 0.86);
+      border: 1px solid rgba(186, 230, 253, 0.42);
+      color: #e0f2fe;
+      font-family: var(--font-body);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      cursor: pointer;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55), 0 0 14px rgba(125, 211, 252, 0.16);
+      transition: transform 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+    }
+    html.xmas-2026 #xmas-snow-toggle {
+      display: inline-flex;
+    }
+    #xmas-snow-toggle:hover {
+      transform: translateY(-2px);
+      border-color: rgba(253, 230, 138, 0.72);
+    }
+    #xmas-snow-toggle.snow-paused {
+      opacity: 0.62;
+      border-color: rgba(148, 163, 184, 0.35);
+    }
+
+    /* Christmas Nativity, Pine Trees, Reindeer & Bells Frieze (Auto-Active until 14.01.2027) */
+    .xmas-nativity-frieze {
+      display: none;
+      margin: 18px auto 12px auto;
+      max-width: 1200px;
+      padding: 14px 24px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(8, 18, 36, 0.86) 0%, rgba(12, 26, 48, 0.82) 50%, rgba(16, 22, 42, 0.86) 100%);
+      border: 1px solid rgba(253, 230, 138, 0.32);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45), 0 0 28px rgba(253, 230, 138, 0.10), inset 0 1px 0 rgba(240, 249, 255, 0.18);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      overflow: hidden;
+      position: relative;
+    }
+    html.xmas-2026 .xmas-nativity-frieze {
+      display: flex;
+    }
+    .xmas-frieze-wing {
+      display: flex;
+      align-items: flex-end;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .xmas-frieze-center {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      text-align: center;
+      flex: 1;
+      min-width: 0;
+    }
+    .xmas-nativity-medallion {
+      flex-shrink: 0;
+      width: 82px;
+      height: 62px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      filter: drop-shadow(0 0 12px rgba(253, 230, 138, 0.35));
+    }
+    .xmas-frieze-copy {
+      min-width: 0;
+    }
+    .xmas-frieze-title {
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #fde68a 0%, #f8fafc 50%, #bae6fd 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 3px;
+    }
+    .xmas-frieze-sub {
+      font-size: 12.5px;
+      color: #cbd5e1;
+      line-height: 1.45;
+    }
+    .xmas-bell-sway {
+      transform-origin: 50% 10%;
+      animation: xmasBellSway 3.6s ease-in-out infinite;
+    }
+    .xmas-star-pulse {
+      transform-origin: center;
+      animation: xmasStarPulse 3.2s ease-in-out infinite alternate;
+    }
+    @keyframes xmasBellSway {
+      0%, 100% { transform: rotate(-6deg); }
+      50% { transform: rotate(6deg); }
+    }
+    @keyframes xmasStarPulse {
+      0% { opacity: 0.78; transform: scale(0.95); }
+      100% { opacity: 1; transform: scale(1.08); }
+    }
+    .xmas-footer-ornaments {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      margin: 0 auto 14px auto;
+      padding-bottom: 12px;
+      max-width: 520px;
+      border-bottom: 1px solid rgba(253, 230, 138, 0.18);
+    }
+    html.xmas-2026 .xmas-footer-ornaments {
+      display: flex;
+    }
+    @media (max-width: 900px) {
+      .xmas-nativity-frieze {
+        flex-direction: column;
+        padding: 14px 16px;
+        gap: 10px;
+      }
+      .xmas-frieze-center {
+        flex-direction: column;
+        gap: 6px;
+      }
+      .xmas-frieze-wing {
+        justify-content: center;
+      }
+    }
+    @media (max-width: 640px) {
+      .xmas-greeting-pill {
+        font-size: 11.5px;
+        padding: 6px 12px;
+      }
+      .xmas-frieze-title {
+        font-size: 11.5px;
+        letter-spacing: 1px;
+      }
+      .xmas-frieze-sub {
+        font-size: 11.5px;
+      }
+      .xmas-footer-ornaments {
+        gap: 12px;
+      }
+      #xmas-snow-toggle {
+        left: 12px;
+        bottom: 18px;
+        width: 36px;
+        height: 36px;
+        padding: 0;
+        justify-content: center;
+        font-size: 15px;
+      }
+      #xmas-snow-toggle-label {
+        display: none;
+      }
+    }
+
   </style>
 </head>
 <body>
+
+  <!-- Scandic Christmas Interactive Connected Snowflake Constellation Background (Auto-Active until 14.01.2027) -->
+  <canvas id="xmas-snow-canvas" aria-hidden="true"></canvas>
+  <button type="button" id="xmas-snow-toggle" aria-label="Toggle winter snowflake network" title="Toggle snowflake network">
+    <span aria-hidden="true">❄️</span>
+    <span id="xmas-snow-toggle-label">Snow: ON</span>
+  </button>
 
   <!-- Floating Glass Navigation -->
   <nav>
@@ -3259,6 +3533,124 @@
   </nav>
 
   <main class="container">
+
+    <!-- Christmas & Nativity 2026–2027 Nordic Ornament Frieze (Auto-Active until 14.01.2027) -->
+    <section class="xmas-nativity-frieze" id="xmas-nativity-frieze" aria-label="Коледна украса и Рождество Христово">
+      <!-- Left Wing: Frosted Nordic Pine Trees + Swaying Golden Christmas Bells -->
+      <div class="xmas-frieze-wing" aria-hidden="true">
+        <svg width="56" height="52" viewBox="0 0 56 52" fill="none">
+          <!-- Tall Nordic Pine Tree -->
+          <polygon points="22,6 11,22 17,22 9,34 15,34 7,45 37,45 29,34 35,34 27,22 33,22" fill="#0f766e" fill-opacity="0.72" stroke="#bae6fd" stroke-width="1.2" stroke-linejoin="round"/>
+          <rect x="19.5" y="45" width="5" height="5" rx="1" fill="#d97706"/>
+          <path d="M22 2 L23.2 5.2 L26.5 6 L23.2 6.8 L22 10 L20.8 6.8 L17.5 6 L20.8 5.2 Z" fill="#fde68a"/>
+          <circle cx="19" cy="26" r="1.6" fill="#fde68a"/>
+          <circle cx="25" cy="31" r="1.5" fill="#fb7185"/>
+          <circle cx="17" cy="38" r="1.5" fill="#bae6fd"/>
+          <circle cx="26" cy="40" r="1.6" fill="#fde68a"/>
+          <!-- Small Companion Pine -->
+          <polygon points="44,18 37,30 41,30 35,44 53,44 47,30 51,30" fill="#047857" fill-opacity="0.65" stroke="#7dd3fc" stroke-width="1" stroke-linejoin="round"/>
+          <rect x="42.5" y="44" width="3" height="5" rx="0.8" fill="#b45309"/>
+          <circle cx="44" cy="16" r="1.5" fill="#fde68a"/>
+        </svg>
+        <!-- Swaying Golden Christmas Bells -->
+        <svg class="xmas-bell-sway" width="44" height="46" viewBox="0 0 44 46" fill="none">
+          <!-- Holly Ribbon Bow -->
+          <path d="M22 10 C17 5 11 7 13 12 C15 15 20 13 22 11 C24 13 29 15 31 12 C33 7 27 5 22 10 Z" fill="#e11d48" stroke="#fde68a" stroke-width="0.9"/>
+          <circle cx="22" cy="11" r="2.2" fill="#fde68a"/>
+          <!-- Left Golden Bell -->
+          <g transform="rotate(-16 18 14)">
+            <path d="M16 14 C11 16 10 24 8 30 L24 30 C22 24 21 16 16 14 Z" fill="url(#xmasBellGold)" stroke="#fef3c7" stroke-width="1.1"/>
+            <ellipse cx="16" cy="30" rx="8" ry="2.2" fill="#d97706" stroke="#fde68a" stroke-width="0.9"/>
+            <circle cx="16" cy="33" r="2.2" fill="#fde68a"/>
+          </g>
+          <!-- Right Golden Bell -->
+          <g transform="rotate(16 26 14)">
+            <path d="M28 14 C23 16 22 24 20 30 L36 30 C34 24 33 16 28 14 Z" fill="url(#xmasBellGold)" stroke="#fef3c7" stroke-width="1.1"/>
+            <ellipse cx="28" cy="30" rx="8" ry="2.2" fill="#d97706" stroke="#fde68a" stroke-width="0.9"/>
+            <circle cx="28" cy="33" r="2.2" fill="#fde68a"/>
+          </g>
+          <defs>
+            <linearGradient id="xmasBellGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fef08a"/>
+              <stop offset="55%" stop-color="#f59e0b"/>
+              <stop offset="100%" stop-color="#b45309"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <!-- Centerpiece: Star of Bethlehem & Nativity Scene (Рождество Христово) -->
+      <div class="xmas-frieze-center">
+        <div class="xmas-nativity-medallion" aria-hidden="true">
+          <svg width="82" height="62" viewBox="0 0 82 62" fill="none">
+            <!-- Soft Holy Starlight Rays -->
+            <path d="M41 13 L25 54 L57 54 Z" fill="url(#xmasStarBeam)" opacity="0.55"/>
+            <!-- Star of Bethlehem (8-Point Radiant Star) -->
+            <g class="xmas-star-pulse">
+              <path d="M41 2 L42.8 10.2 L51 12 L42.8 13.8 L41 22 L39.2 13.8 L31 12 L39.2 10.2 Z" fill="#fef08a"/>
+              <path d="M41 6.5 L42 11 L46.5 12 L42 13 L41 17.5 L40 13 L35.5 12 L40 11 Z" fill="#ffffff"/>
+              <line x1="35" y1="6" x2="47" y2="18" stroke="#fde68a" stroke-width="1" opacity="0.8"/>
+              <line x1="47" y1="6" x2="35" y2="18" stroke="#fde68a" stroke-width="1" opacity="0.8"/>
+            </g>
+            <!-- Bethlehem Stable Roof Arch -->
+            <path d="M12 36 L41 22 L70 36" stroke="#fde68a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="17" y1="34" x2="17" y2="55" stroke="#bae6fd" stroke-width="1.2" opacity="0.65"/>
+            <line x1="65" y1="34" x2="65" y2="55" stroke="#bae6fd" stroke-width="1.2" opacity="0.65"/>
+            <!-- Joseph Silhouette (Left) -->
+            <circle cx="29" cy="39" r="3" fill="#e0f2fe"/>
+            <path d="M24 55 C24 46 26.5 43 29 43 C31.5 43 33.5 46 34 55 Z" fill="#bae6fd" fill-opacity="0.85"/>
+            <line x1="22" y1="36" x2="23.5" y2="55" stroke="#fde68a" stroke-width="1.2" stroke-linecap="round"/>
+            <!-- Mary Silhouette (Right, kneeling in reverence) -->
+            <circle cx="53" cy="40" r="2.9" fill="#e0f2fe"/>
+            <path d="M48 55 C48.5 47 50.5 44 53 44 C55.5 44 58 47 58.5 55 Z" fill="#bae6fd" fill-opacity="0.85"/>
+            <!-- Holy Manger & Christ Child with Radiant Halo (Center) -->
+            <circle cx="41" cy="46.5" r="5.5" fill="#fef08a" fill-opacity="0.28"/>
+            <circle cx="41" cy="46.5" r="2.2" fill="#fef9c3"/>
+            <path d="M35.5 49 L46.5 49 L44.5 54 L37.5 54 Z" fill="#f59e0b" stroke="#fef08a" stroke-width="0.9"/>
+            <line x1="36" y1="56" x2="46" y2="50" stroke="#fde68a" stroke-width="1.1"/>
+            <line x1="46" y1="56" x2="36" y2="50" stroke="#fde68a" stroke-width="1.1"/>
+            <!-- Ground Line -->
+            <line x1="8" y1="56" x2="74" y2="56" stroke="rgba(186,230,253,0.45)" stroke-width="1.1" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="xmasStarBeam" x1="41" y1="12" x2="41" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#fef08a" stop-opacity="0.65"/>
+                <stop offset="100%" stop-color="#bae6fd" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="xmas-frieze-copy">
+          <div class="xmas-frieze-title" id="xmas-frieze-title">✦ NATIVITY &amp; MERRY CHRISTMAS · 2026 – 2027 ✦</div>
+          <div class="xmas-frieze-sub" id="xmas-frieze-sub">Light, peace, and well-being to every home · Festive Season until 14 January 2027</div>
+        </div>
+      </div>
+
+      <!-- Right Wing: Nordic Reindeer + Frosted Pine Tree -->
+      <div class="xmas-frieze-wing" aria-hidden="true">
+        <!-- Graceful Nordic Reindeer Silhouette -->
+        <svg width="58" height="48" viewBox="0 0 58 48" fill="none">
+          <!-- Antlers -->
+          <path d="M16 14 L12 6 M13.5 9 L9.5 9.5 M14.5 11 L17 6 M19 14 L22 5 M20.5 9 L24.5 8.5 M20 11 L18 7" stroke="#fde68a" stroke-width="1.25" stroke-linecap="round"/>
+          <!-- Head & Graceful Neck -->
+          <path d="M11 17 C13 15 16 14 19 15 L22 22 C26 21 36 21 43 23 C46 24 49 23 51 21 C50 24 48 26 45 27 L47 42 L44.5 42 L41.5 31 L27 31 L24 42 L21.5 42 L23 29 L18 26 L16 20 C13 20 10.5 19 11 17 Z" fill="#e0f2fe" fill-opacity="0.88" stroke="#bae6fd" stroke-width="1" stroke-linejoin="round"/>
+          <!-- Back legs -->
+          <path d="M25.5 31 L28.5 42 L30.5 42 L28.5 31" fill="#bae6fd" fill-opacity="0.72"/>
+          <path d="M39 30.5 L37 42 L39 42 L41.5 31" fill="#bae6fd" fill-opacity="0.72"/>
+          <!-- Festive Gold Collar & Tiny Bell -->
+          <path d="M18.5 22.5 L23 24.5" stroke="#e11d48" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="20.5" cy="25.5" r="1.8" fill="#fde68a"/>
+        </svg>
+        <!-- Frosted Nordic Pine Tree -->
+        <svg width="46" height="52" viewBox="0 0 46 52" fill="none">
+          <polygon points="23,6 12,22 18,22 10,34 16,34 8,45 38,45 30,34 36,34 28,22 34,22" fill="#0f766e" fill-opacity="0.72" stroke="#bae6fd" stroke-width="1.2" stroke-linejoin="round"/>
+          <rect x="20.5" y="45" width="5" height="5" rx="1" fill="#d97706"/>
+          <path d="M23 2 L24.2 5.2 L27.5 6 L24.2 6.8 L23 10 L21.8 6.8 L18.5 6 L21.8 5.2 Z" fill="#fde68a"/>
+          <circle cx="20" cy="27" r="1.5" fill="#bae6fd"/>
+          <circle cx="26" cy="33" r="1.6" fill="#fde68a"/>
+          <circle cx="19" cy="40" r="1.5" fill="#fb7185"/>
+        </svg>
+      </div>
+    </section>
 
     <!-- Nikulden 2026 Festive Poster (Active 06.12.2026 until 23:59:59 EET) -->
     <section id="nikulden-poster-2026" class="nikulden-poster notranslate" translate="no" aria-label="Поздрав за Никулден 2026">
@@ -3343,6 +3735,9 @@
           <div class="status-badge">
             <span class="status-dot"></span>
             <span id="badge-status" class="notranslate" translate="no">System Live · Zero-Cloud Architecture</span>
+          </div>
+          <div class="xmas-greeting-pill" id="xmas-greeting-pill">
+            <span id="xmas-greeting-text">✨ Merry Christmas &amp; Blessed 2027 · DYNKV Studio, Helsinki ❄️</span>
           </div>
         </div>
 
@@ -4518,6 +4913,14 @@
   <!-- Footer -->
   <footer>
     <div class="container">
+      <!-- Festive Footer Ornament Garland (Pine · Bells · Star of Bethlehem · Reindeer · Pine · Auto-Active until 14.01.2027) -->
+      <div class="xmas-footer-ornaments" id="xmas-footer-ornaments" aria-hidden="true">
+        <svg width="26" height="30" viewBox="0 0 26 30" fill="none"><polygon points="13,3 6,13 10,13 4,24 22,24 16,13 20,13" fill="#0f766e" fill-opacity="0.7" stroke="#bae6fd" stroke-width="1"/><rect x="11.5" y="24" width="3" height="4" fill="#d97706"/><circle cx="13" cy="2.5" r="1.5" fill="#fde68a"/></svg>
+        <svg class="xmas-bell-sway" width="24" height="26" viewBox="0 0 24 26" fill="none"><path d="M12 5 C8 6.5 7.5 13 5.5 18 L18.5 18 C16.5 13 16 6.5 12 5 Z" fill="#f59e0b" stroke="#fef08a" stroke-width="1"/><circle cx="12" cy="20.5" r="1.8" fill="#fde68a"/><circle cx="12" cy="4.2" r="1.5" fill="#e11d48"/></svg>
+        <svg class="xmas-star-pulse" width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 2 L16 12 L26 14 L16 16 L14 26 L12 16 L2 14 L12 12 Z" fill="#fef08a"/><circle cx="14" cy="14" r="2.2" fill="#ffffff"/></svg>
+        <svg width="32" height="28" viewBox="0 0 32 28" fill="none"><path d="M9 9 L6 4 M11 9 L13 4" stroke="#fde68a" stroke-width="1.1" stroke-linecap="round"/><path d="M6 11 C7.5 9.5 9.5 9 11 10 L13 14 C16 13.5 21 13.5 25 14.5 C27 15 28 14 29 13 C28 15 27 16.5 25.5 17 L26.5 25 L25 25 L23 19 L15 19 L13.5 25 L12 25 L13 18 L10 16 L9 12.5 C7.5 12.5 6 12 6 11 Z" fill="#e0f2fe" fill-opacity="0.88"/></svg>
+        <svg width="26" height="30" viewBox="0 0 26 30" fill="none"><polygon points="13,3 6,13 10,13 4,24 22,24 16,13 20,13" fill="#0f766e" fill-opacity="0.7" stroke="#bae6fd" stroke-width="1"/><rect x="11.5" y="24" width="3" height="4" fill="#d97706"/><circle cx="13" cy="2.5" r="1.5" fill="#fde68a"/></svg>
+      </div>
       <p style="font-size: 15px; font-weight: 700; color: #fff; font-family: var(--font-display);" class="notranslate" translate="no">DYNKV Studio</p>
       <p id="footer-formula">Природа + Технологии + Човечност = Хармония</p>
       
@@ -5094,6 +5497,9 @@
         descNvidiaDev: "Участник в програмата <strong>NVIDIA Developer</strong>.",
         linkNvidiaDev: "<span>developer.nvidia.com</span> ↗",
         footerNvidiaPill: "NVIDIA Developer Program Member",
+        xmasFriezeTitle: "✦ РОЖДЕСТВО ХРИСТОВО · 2026 – 2027 ✦",
+        xmasFriezeSub: "Светлина, мир и благоденствие във всеки дом · Празничен сезон до 14 януари 2027",
+        xmasGreetingText: "✨ Честито Рождество Христово и светла 2027 година · DYNKV Studio, Хелзинки ❄️",
         footerCopy: "© 2026 DYNKV Studio · Helsinki, Finland · Всички права запазени."
       },
       en: {
@@ -5338,6 +5744,9 @@
         descNvidiaDev: "Member of the <strong>NVIDIA Developer Program</strong>.",
         linkNvidiaDev: "<span>developer.nvidia.com</span> ↗",
         footerNvidiaPill: "NVIDIA Developer Program Member",
+        xmasFriezeTitle: "✦ NATIVITY &amp; MERRY CHRISTMAS · 2026 – 2027 ✦",
+        xmasFriezeSub: "Light, peace, and well-being to every home · Festive Season until 14 January 2027",
+        xmasGreetingText: "✨ Merry Christmas &amp; Blessed 2027 · DYNKV Studio, Helsinki ❄️",
         footerCopy: "© 2026 DYNKV Studio · Helsinki, Finland · All rights reserved."
       }
     };
@@ -5787,6 +6196,424 @@
         document.addEventListener('DOMContentLoaded', start);
       } else {
         start();
+      }
+    })();
+  </script>
+
+  <!-- =========================================================
+       SCANDIC CHRISTMAS 2026–2027 CONNECTED SNOWFLAKE NETWORK
+       Auto-Active until 2027-01-14T23:59:59+02:00 (or ?xmas=1)
+       5 Distinct Crystal Archetypes · Constellation Filaments · Cursor Zoom
+       ========================================================= -->
+  <script>
+    (function initDynkvScandicChristmasSnow() {
+      var XMAS_END_TS = new Date('2027-01-14T23:59:59+02:00').getTime();
+      var forcePreview = /[?&]xmas=1\b/i.test(window.location.search);
+      if (!forcePreview && Date.now() > XMAS_END_TS) return;
+
+      document.documentElement.classList.add('xmas-2026');
+
+      function boot() {
+        var canvas = document.getElementById('xmas-snow-canvas');
+        var toggleBtn = document.getElementById('xmas-snow-toggle');
+        var toggleLbl = document.getElementById('xmas-snow-toggle-label');
+        if (!canvas || !canvas.getContext) return;
+
+        var ctx = canvas.getContext('2d');
+        var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var snowEnabled = true;
+        try {
+          if (sessionStorage.getItem('dynkv_xmas_snow_off') === '1') snowEnabled = false;
+        } catch (err) {}
+
+        var W = 0, H = 0, dpr = 1;
+        var flakes = [];
+        var pointer = { x: -9999, y: -9999, active: false };
+        var rafId = null;
+
+        var PALETTE = [
+          { r: 248, g: 250, b: 252 }, // Frost white
+          { r: 224, g: 242, b: 254 }, // Scandic ice blue
+          { r: 186, g: 230, b: 253 }, // Nordic sky frost
+          { r: 125, g: 211, b: 252 }, // Aurora cyan ice
+          { r: 253, g: 230, b: 138 }  // Subtle warm Christmas starlight gold
+        ];
+
+        function updateToggleUi() {
+          if (!toggleBtn || !toggleLbl) return;
+          var isBg = (document.documentElement.lang === 'bg');
+          toggleLbl.textContent = isBg
+            ? (snowEnabled ? 'Сняг: ВКЛ' : 'Сняг: ИЗКЛ')
+            : (snowEnabled ? 'Snow: ON' : 'Snow: OFF');
+          toggleBtn.classList.toggle('snow-paused', !snowEnabled);
+          canvas.style.opacity = snowEnabled ? '1' : '0';
+        }
+
+        function createFlake(randomY) {
+          var isMobile = W < 768;
+          var type = Math.floor(Math.random() * 5); // 5 distinct crystal archetypes
+          var colorIdx = Math.random() < 0.14 ? 4 : Math.floor(Math.random() * 4);
+          var baseRadius = (isMobile ? 4.8 : 5.6) + Math.random() * (isMobile ? 5.0 : 6.4);
+          return {
+            x: Math.random() * W,
+            y: randomY ? Math.random() * H : -24 - Math.random() * 40,
+            vx: (Math.random() - 0.5) * 0.28,
+            vy: 0.24 + Math.random() * 0.42,
+            swayAmp: 0.22 + Math.random() * 0.42,
+            swaySpeed: 0.004 + Math.random() * 0.008,
+            swayPhase: Math.random() * Math.PI * 2,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.009,
+            baseRadius: baseRadius,
+            scale: 1,
+            glow: 0,
+            type: type,
+            branchRatio: 0.45 + Math.random() * 0.22,
+            alpha: 0.36 + Math.random() * 0.36,
+            col: PALETTE[colorIdx]
+          };
+        }
+
+        function resize() {
+          W = window.innerWidth;
+          H = window.innerHeight;
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = Math.floor(W * dpr);
+          canvas.height = Math.floor(H * dpr);
+          canvas.style.width = W + 'px';
+          canvas.style.height = H + 'px';
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+          var targetCount = W < 640 ? 32 : (W < 1024 ? 48 : 68);
+          if (flakes.length === 0) {
+            for (var i = 0; i < targetCount; i++) flakes.push(createFlake(true));
+          } else if (flakes.length < targetCount) {
+            while (flakes.length < targetCount) flakes.push(createFlake(true));
+          } else if (flakes.length > targetCount) {
+            flakes.length = targetCount;
+          }
+        }
+
+        // Draw 5 distinct geometric crystal snowflake archetypes
+        function drawCrystal(f, radius, opacity, boost) {
+          ctx.save();
+          ctx.translate(f.x, f.y);
+          ctx.rotate(f.angle);
+
+          var c = f.col;
+          var strokeStyle = 'rgba(' + c.r + ',' + c.g + ',' + c.b + ',' + opacity.toFixed(3) + ')';
+          ctx.strokeStyle = strokeStyle;
+          ctx.fillStyle = strokeStyle;
+          ctx.lineCap = 'round';
+          ctx.lineWidth = Math.max(0.85, (radius / 9.5) * (1 + boost * 0.28));
+
+          // Soft halo bloom when zoomed near cursor
+          if (boost > 0.12) {
+            var grad = ctx.createRadialGradient(0, 0, radius * 0.15, 0, 0, radius * 1.65);
+            grad.addColorStop(0, 'rgba(' + c.r + ',' + c.g + ',' + c.b + ',' + (0.26 * boost).toFixed(3) + ')');
+            grad.addColorStop(1, 'rgba(' + c.r + ',' + c.g + ',' + c.b + ',0)');
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.arc(0, 0, radius * 1.65, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = strokeStyle;
+          }
+
+          var i, a, r = radius, br = f.branchRatio;
+
+          if (f.type === 0) {
+            // Archetype 0: Classic 6-Arm Dendrite with Double Chevrons
+            for (i = 0; i < 6; i++) {
+              ctx.save();
+              ctx.rotate((Math.PI / 3) * i);
+              ctx.beginPath();
+              ctx.moveTo(0, 0);
+              ctx.lineTo(0, -r);
+              // Inner chevron
+              ctx.moveTo(0, -r * 0.48);
+              ctx.lineTo(-r * 0.26 * br, -r * 0.68);
+              ctx.moveTo(0, -r * 0.48);
+              ctx.lineTo(r * 0.26 * br, -r * 0.68);
+              // Outer chevron
+              ctx.moveTo(0, -r * 0.74);
+              ctx.lineTo(-r * 0.2, -r * 0.9);
+              ctx.moveTo(0, -r * 0.74);
+              ctx.lineTo(r * 0.2, -r * 0.9);
+              ctx.stroke();
+              ctx.restore();
+            }
+          } else if (f.type === 1) {
+            // Archetype 1: Stellar Plate with Inner Frost Hexagon & Faceted Spires
+            ctx.beginPath();
+            for (i = 0; i < 6; i++) {
+              a = (Math.PI / 3) * i;
+              var hx = Math.cos(a) * r * 0.42;
+              var hy = Math.sin(a) * r * 0.42;
+              if (i === 0) ctx.moveTo(hx, hy); else ctx.lineTo(hx, hy);
+            }
+            ctx.closePath();
+            ctx.stroke();
+            for (i = 0; i < 6; i++) {
+              ctx.save();
+              ctx.rotate((Math.PI / 3) * i);
+              ctx.beginPath();
+              ctx.moveTo(0, -r * 0.42);
+              ctx.lineTo(0, -r);
+              ctx.moveTo(-r * 0.14, -r * 0.72);
+              ctx.lineTo(0, -r * 0.88);
+              ctx.lineTo(r * 0.14, -r * 0.72);
+              ctx.stroke();
+              ctx.restore();
+            }
+          } else if (f.type === 2) {
+            // Archetype 2: 12-Point Starburst Ice Crystal
+            ctx.beginPath();
+            ctx.arc(0, 0, r * 0.18, 0, Math.PI * 2);
+            ctx.stroke();
+            for (i = 0; i < 12; i++) {
+              ctx.save();
+              ctx.rotate((Math.PI / 6) * i);
+              var len = (i % 2 === 0) ? r : r * 0.56;
+              ctx.beginPath();
+              ctx.moveTo(0, -r * 0.18);
+              ctx.lineTo(0, -len);
+              ctx.stroke();
+              if (i % 2 === 0) {
+                ctx.beginPath();
+                ctx.arc(0, -len, Math.max(0.9, r * 0.08), 0, Math.PI * 2);
+                ctx.fill();
+              }
+              ctx.restore();
+            }
+          } else if (f.type === 3) {
+            // Archetype 3: Ornate Fernlike Stellar Dendrite
+            for (i = 0; i < 6; i++) {
+              ctx.save();
+              ctx.rotate((Math.PI / 3) * i);
+              ctx.beginPath();
+              ctx.moveTo(0, 0);
+              ctx.lineTo(0, -r);
+              ctx.moveTo(0, -r * 0.34); ctx.lineTo(-r * 0.22, -r * 0.48);
+              ctx.moveTo(0, -r * 0.34); ctx.lineTo(r * 0.22, -r * 0.48);
+              ctx.moveTo(0, -r * 0.58); ctx.lineTo(-r * 0.28, -r * 0.74);
+              ctx.moveTo(0, -r * 0.58); ctx.lineTo(r * 0.28, -r * 0.74);
+              ctx.moveTo(0, -r * 0.8);  ctx.lineTo(-r * 0.14, -r * 0.92);
+              ctx.moveTo(0, -r * 0.8);  ctx.lineTo(r * 0.14, -r * 0.92);
+              ctx.stroke();
+              ctx.restore();
+            }
+          } else {
+            // Archetype 4: Frosted Hex-Lattice with Pearl Tips
+            ctx.beginPath();
+            for (i = 0; i < 6; i++) {
+              a = (Math.PI / 3) * i - Math.PI / 2;
+              var px = Math.cos(a) * r * 0.52;
+              var py = Math.sin(a) * r * 0.52;
+              if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+            }
+            ctx.closePath();
+            ctx.stroke();
+            for (i = 0; i < 6; i++) {
+              ctx.save();
+              ctx.rotate((Math.PI / 3) * i);
+              ctx.beginPath();
+              ctx.moveTo(0, 0);
+              ctx.lineTo(0, -r * 0.94);
+              ctx.stroke();
+              ctx.beginPath();
+              ctx.arc(0, -r * 0.94, Math.max(1.1, r * 0.11), 0, Math.PI * 2);
+              ctx.fill();
+              ctx.restore();
+            }
+          }
+
+          ctx.restore();
+        }
+
+        function renderFrame(tick) {
+          ctx.clearRect(0, 0, W, H);
+          if (!snowEnabled) return;
+
+          var isMobile = W < 768;
+          var linkDist = isMobile ? 115 : 165;
+          var linkDistSq = linkDist * linkDist;
+          var zoomRadius = isMobile ? 145 : 215;
+          var zoomRadiusSq = zoomRadius * zoomRadius;
+
+          // 1. Update positions & smooth cursor zoom
+          for (var i = 0; i < flakes.length; i++) {
+            var f = flakes[i];
+            if (!reducedMotion) {
+              f.swayPhase += f.swaySpeed;
+              f.x += f.vx + Math.sin(f.swayPhase) * f.swayAmp;
+              f.y += f.vy;
+              if (f.y > H + 32) {
+                f.y = -24;
+                f.x = Math.random() * W;
+              }
+              if (f.x < -32) f.x = W + 32;
+              if (f.x > W + 32) f.x = -32;
+            }
+
+            var targetScale = 1;
+            var targetGlow = 0;
+            if (pointer.active) {
+              var dx = f.x - pointer.x;
+              var dy = f.y - pointer.y;
+              var dSq = dx * dx + dy * dy;
+              if (dSq < zoomRadiusSq) {
+                var p = 1 - Math.sqrt(dSq) / zoomRadius;
+                var eased = p * p * (3 - 2 * p);
+                targetScale = 1 + eased * (isMobile ? 1.35 : 1.85); // smooth zoom up to 2.85x
+                targetGlow = eased;
+              }
+            }
+            f.scale += (targetScale - f.scale) * 0.12;
+            f.glow += (targetGlow - f.glow) * 0.12;
+
+            if (!reducedMotion) {
+              // Slow down rotation slightly under cursor so crystal geometry is clearly admired
+              f.angle += f.spin * (1 - f.glow * 0.55);
+            }
+          }
+
+          // 2. Draw crystalline constellation filaments connecting nearby distinct snowflakes
+          ctx.lineCap = 'round';
+          for (var a = 0; a < flakes.length; a++) {
+            var fa = flakes[a];
+            for (var b = a + 1; b < flakes.length; b++) {
+              var fb = flakes[b];
+              var ldx = fa.x - fb.x;
+              var ldy = fa.y - fb.y;
+              var distSq = ldx * ldx + ldy * ldy;
+              if (distSq < linkDistSq) {
+                var factor = 1 - Math.sqrt(distSq) / linkDist;
+                var glowBoost = Math.max(fa.glow, fb.glow);
+                var lineAlpha = factor * (0.19 + glowBoost * 0.34);
+                ctx.lineWidth = 0.65 + glowBoost * 0.75;
+                if (glowBoost > 0.35) {
+                  // Luminous Scandic ice-gold frost thread near cursor
+                  ctx.strokeStyle = 'rgba(224, 242, 254,' + lineAlpha.toFixed(3) + ')';
+                } else {
+                  ctx.strokeStyle = 'rgba(186, 230, 253,' + lineAlpha.toFixed(3) + ')';
+                }
+                ctx.beginPath();
+                ctx.moveTo(fa.x, fa.y);
+                ctx.lineTo(fb.x, fb.y);
+                ctx.stroke();
+              }
+            }
+
+            // Delicate radial frost thread toward active cursor for closest crystals
+            if (pointer.active && fa.glow > 0.25) {
+              ctx.lineWidth = 0.7 + fa.glow * 0.55;
+              ctx.strokeStyle = 'rgba(253, 230, 138,' + (fa.glow * 0.24).toFixed(3) + ')';
+              ctx.beginPath();
+              ctx.moveTo(fa.x, fa.y);
+              ctx.lineTo(pointer.x, pointer.y);
+              ctx.stroke();
+            }
+          }
+
+          // 3. Draw each unique crystalline snowflake with cursor zoom magnification
+          for (var k = 0; k < flakes.length; k++) {
+            var fk = flakes[k];
+            var curRadius = fk.baseRadius * fk.scale;
+            var curAlpha = Math.min(0.96, fk.alpha + fk.glow * 0.45);
+            drawCrystal(fk, curRadius, curAlpha, fk.glow);
+          }
+        }
+
+        function loop(ts) {
+          if (!document.hidden && snowEnabled) {
+            renderFrame(ts);
+          }
+          if (!reducedMotion && snowEnabled) {
+            rafId = requestAnimationFrame(loop);
+          } else {
+            rafId = null;
+          }
+        }
+
+        function startLoop() {
+          if (rafId) cancelAnimationFrame(rafId);
+          if (!snowEnabled) {
+            ctx.clearRect(0, 0, W, H);
+            return;
+          }
+          if (reducedMotion) {
+            renderFrame(0);
+          } else {
+            rafId = requestAnimationFrame(loop);
+          }
+        }
+
+        window.addEventListener('resize', function() {
+          resize();
+          if (reducedMotion && snowEnabled) renderFrame(0);
+        }, { passive: true });
+
+        window.addEventListener('mousemove', function(e) {
+          pointer.x = e.clientX;
+          pointer.y = e.clientY;
+          pointer.active = true;
+          if (reducedMotion && snowEnabled) renderFrame(0);
+        }, { passive: true });
+
+        document.addEventListener('mouseleave', function() {
+          pointer.active = false;
+        });
+
+        window.addEventListener('touchstart', function(e) {
+          if (e.touches && e.touches[0]) {
+            pointer.x = e.touches[0].clientX;
+            pointer.y = e.touches[0].clientY;
+            pointer.active = true;
+          }
+        }, { passive: true });
+
+        window.addEventListener('touchmove', function(e) {
+          if (e.touches && e.touches[0]) {
+            pointer.x = e.touches[0].clientX;
+            pointer.y = e.touches[0].clientY;
+            pointer.active = true;
+          }
+        }, { passive: true });
+
+        window.addEventListener('touchend', function() {
+          pointer.active = false;
+        }, { passive: true });
+
+        document.addEventListener('visibilitychange', function() {
+          if (!document.hidden && snowEnabled && !reducedMotion && !rafId) {
+            startLoop();
+          }
+        });
+
+        if (toggleBtn) {
+          toggleBtn.addEventListener('click', function() {
+            snowEnabled = !snowEnabled;
+            try {
+              sessionStorage.setItem('dynkv_xmas_snow_off', snowEnabled ? '0' : '1');
+            } catch (err) {}
+            updateToggleUi();
+            startLoop();
+          });
+        }
+
+        // Keep toggle label synced when user switches BG/EN language
+        var langObs = new MutationObserver(updateToggleUi);
+        langObs.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+
+        resize();
+        updateToggleUi();
+        startLoop();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', boot);
+      } else {
+        boot();
       }
     })();
   </script>
