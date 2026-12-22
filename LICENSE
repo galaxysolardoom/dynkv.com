@@ -1,0 +1,42 @@
+DYNKV Studio Proprietary License — All Rights Reserved & Strict No-AI-Training Notice
+
+Copyright (c) 2026 tekifuto · DYNKV Studio (Helsinki, Finland).
+All Rights Reserved.
+
+Official Domain: https://dynkv.com
+Official Contact: contact@dynkv.com
+
+1. PROPRIETARY RIGHTS
+All source code, markup, stylesheets, interactive web interfaces, visual assets,
+logos, typography pairings, benchmark dossiers, architectural documentation,
+and content in this repository ("Material") are the exclusive proprietary
+intellectual property of DYNKV Studio (Helsinki, Finland).
+
+No license or right is granted to copy, reproduce, modify, merge, publish,
+distribute, sublicense, mirror, frame, or create derivative works from any
+portion of this Material, in whole or in part, for commercial or non-commercial
+purposes, without prior explicit written authorization from DYNKV Studio.
+
+2. EXPLICIT RESERVATION OF RIGHTS AGAINST AI TRAINING & TEXT/DATA MINING (TDM)
+Pursuant to Article 4(3) of Directive (EU) 2019/790 on Copyright and Related
+Rights in the Digital Single Market (CDSM Directive) and applicable international
+copyright treaties (including the Berne Convention), DYNKV Studio expressly
+reserves all rights regarding text and data mining (TDM).
+
+Automated scraping, crawling, indexing, dataset inclusion, pretraining,
+fine-tuning, reinforcement learning, embedding extraction, RAG ingestion,
+or evaluation by any artificial intelligence or machine learning system,
+crawler, or organization — including without limitation Anthropic (Claude /
+ClaudeBot / Claude-Web), OpenAI (GPTBot / ChatGPT-User), Google-Extended,
+PerplexityBot, ByteDance (Bytespider), Common Crawl (CCBot), Meta, or any
+other autonomous agent or commercial AI vendor — is strictly prohibited without
+a signed written license agreement from DYNKV Studio.
+
+3. EVALUATION & COMMERCIAL LICENSING
+Controlled technical evaluations, enterprise pilots, and commercial licensing
+inquiries are conducted exclusively under Mutual NDA via contact@dynkv.com.
+
+4. NO WARRANTY
+THIS MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL DYNKV STUDIO BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM UNAUTHORIZED USE OF THIS MATERIAL.
