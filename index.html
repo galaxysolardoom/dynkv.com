@@ -3608,7 +3608,8 @@
           <a href="#shumo" id="link-shumo" class="notranslate" translate="no" onclick="closeMobileNav()">SHUMo'Lily</a>
           <a href="#manifesto" id="link-manifesto" onclick="closeMobileNav()">Manifesto</a>
           <a href="#collaboration" id="link-collab" onclick="closeMobileNav()">Collaboration</a>
-          <a href="#contact" id="link-contact" onclick="closeMobileNav()">Contact</a>
+          <a href="evaluation.html" id="link-eval" onclick="closeMobileNav()">Evaluation</a>
+          <a href="inquire.html" id="link-contact" onclick="closeMobileNav()">Pilot / NDA</a>
         </div>
         <!-- Official live dynkv.com is strictly English (personal BG/EN preview kept locally) -->
         <button type="button" class="mobile-menu-toggle" id="mobile-nav-btn" onclick="toggleMobileNav(event)" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -4120,14 +4121,17 @@
             </div>
 
             <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
-              <a href="https://github.com/galaxysolardoom/dynkv.com/blob/main/wcsstp-benchmark/BENCHMARK_REPORT_V2_NIM.json" target="_blank" rel="noopener noreferrer" class="nda-action-btn" style="text-decoration: none; font-size: 13px; font-weight: 700; padding: 11px 18px; border-color: rgba(52, 211, 153, 0.55); color: #34d399;">
-                <span>Inspect SHA-512 Audit Report (JSON) ↗</span>
+              <a href="evaluation.html" class="nda-action-btn" style="text-decoration: none; font-size: 13px; font-weight: 700; padding: 11px 18px; border-color: rgba(52, 211, 153, 0.55); color: #34d399;">
+                <span>📄 Evaluation Whitepaper (EN)</span>
               </a>
-              <a href="https://github.com/galaxysolardoom/dynkv.com/tree/main/wcsstp-benchmark" target="_blank" rel="noopener noreferrer" class="nda-action-btn" style="text-decoration: none; font-size: 13px; font-weight: 700; padding: 11px 18px;">
-                <span id="btn-open-bm">Open Evaluation Dossier (GitHub) ↗</span>
+              <a href="assets/WCSSTP_Evaluation_Whitepaper_v2_1_EN.pdf" download class="nda-action-btn" style="text-decoration: none; font-size: 13px; font-weight: 700; padding: 11px 18px;">
+                <span>↓ Download A4 PDF</span>
               </a>
-              <a href="mailto:contact@dynkv.com?subject=WCSSTP%20v2.1%20Controlled%20Pilot%20(Mutual%20NDA)" class="nda-action-btn" style="text-decoration: none; font-size: 13px; font-weight: 700; padding: 11px 18px; border-color: rgba(0, 229, 255, 0.5); color: var(--cyan);">
-                <span>Request Controlled Pilot (Mutual NDA) · contact@dynkv.com</span>
+              <a href="https://github.com/galaxysolardoom/dynkv.com/blob/main/wcsstp-benchmark/BENCHMARK_REPORT_V2_NIM.json" target="_blank" rel="noopener noreferrer" class="nda-action-btn" style="text-decoration: none; font-size: 13px; font-weight: 700; padding: 11px 18px;">
+                <span>Inspect Raw JSON ↗</span>
+              </a>
+              <a href="inquire.html?topic=WCSSTP-Pilot" class="nda-action-btn" style="text-decoration: none; font-size: 13px; font-weight: 700; padding: 11px 18px; border-color: rgba(0, 229, 255, 0.55); color: var(--cyan);">
+                <span>Request Pilot / Mutual NDA (10-Q Form) →</span>
               </a>
             </div>
           </div>
@@ -4847,8 +4851,12 @@
         <h2 class="contact-title" id="title-contact">Contact D.Y.N.K.V. Studio</h2>
         <p class="contact-sub" id="sub-contact">Official communications network for partnerships, tech inquiries, and investments.</p>
         
-        <div class="mail-cards-grid" style="display: flex; justify-content: center; max-width: 440px; margin: 0 auto 28px;">
-          <a href="mailto:contact@dynkv.com" class="mail-card-item" style="width: 100%; text-align: center;">
+        <div class="mail-cards-grid" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; max-width: 720px; margin: 0 auto 28px;">
+          <a href="inquire.html" class="mail-card-item" style="flex: 1 1 280px; text-align: center; border-color: rgba(0, 229, 255, 0.55);">
+            <span class="mail-role">Single Entry · 10-Question Intake</span>
+            <span class="mail-address" style="color: var(--cyan);">Request Pilot / Mutual NDA →</span>
+          </a>
+          <a href="mailto:contact@dynkv.com" class="mail-card-item" style="flex: 1 1 240px; text-align: center;">
             <span class="mail-role" id="role-c1">Official Contact</span>
             <span class="mail-address">contact@dynkv.com</span>
           </a>
@@ -4885,6 +4893,8 @@
         © 2026 DYNKV Studio · Helsinki, Finland · All rights reserved.
       </p>
       <p style="margin-top: 8px; font-size: 11.5px; color: var(--text-muted);" id="footer-legal-links">
+        <a href="evaluation.html" style="color: var(--text-muted); text-decoration: none; margin: 0 8px;">Evaluation Whitepaper</a> ·
+        <a href="inquire.html" style="color: var(--text-muted); text-decoration: none; margin: 0 8px;">Request Pilot / NDA</a> ·
         <a href="privacy.html" style="color: var(--text-muted); text-decoration: none; margin: 0 8px;">Privacy Policy</a> ·
         <a href="terms.html" style="color: var(--text-muted); text-decoration: none; margin: 0 8px;">Terms &amp; Legal Notice</a> ·
         <a href="mailto:contact@dynkv.com" style="color: var(--text-muted); text-decoration: none; margin: 0 8px;">contact@dynkv.com</a>
@@ -5505,7 +5515,7 @@
         yaarcMetric4: "Geometric Resonance &amp; Fail-Closed Guard",
         yaarcBtnRepo: "🔗 GitHub: YARc-ARc-Compiler-Test",
 
-        linkContact: "Contact",
+        linkContact: "Pilot / NDA",
 
         heroBrand: "D.Y.N.K.V. Studio",
         heroTagline: "Inspired by Nature’s Experience — Toward Well-Being and Progress Through Technological Advancement.",
