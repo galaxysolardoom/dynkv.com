@@ -3740,61 +3740,6 @@
       </div>
     </section>
 
-    <!-- Nikulden 2026 Festive Poster (Active 06.12.2026 until 23:59:59 EET) -->
-    <section id="nikulden-poster-2026" class="nikulden-poster notranslate" translate="no" aria-label="Поздрав за Никулден 2026">
-      <button type="button" class="nikulden-close" id="nikulden-close-btn" aria-label="Затвори поздрава">&times;</button>
-      <div class="nikulden-icon-wrap">
-        <img src="assets/st_nicholas_nikulden_2026.jpg" alt="Православна икона на Свети Николай Чудотворец" loading="eager">
-      </div>
-      <div class="nikulden-body">
-        <div class="nikulden-badge">⚓ 6.12.2026 · НИКУЛДЕН</div>
-        <h2 class="nikulden-title">Честит празник, бургазлии!</h2>
-        <p class="nikulden-text">
-          Нека Свети Николай Чудотворец закриля моряците, рибарите и всички хора на път — да им дарява спокойно море, попътен вятър и сигурен пристан. Нека пази домовете и семействата ви, да носи здраве, благополучие, светла надежда и мир в сърцата на всички именици и жители на красивия Бургас!
-        </p>
-        <div class="nikulden-sign">— с уважение, DYNKV Studio</div>
-      </div>
-    </section>
-    <script>
-      (function () {
-        var poster = document.getElementById('nikulden-poster-2026');
-        var closeBtn = document.getElementById('nikulden-close-btn');
-        var expiresAt = new Date('2026-12-06T23:59:59+02:00').getTime();
-        var dismissed = false;
-        try {
-          dismissed = sessionStorage.getItem('nikulden_2026_dismissed') === '1';
-        } catch (e) {}
-
-        function removePoster() {
-          if (poster && poster.parentNode) {
-            poster.parentNode.removeChild(poster);
-          }
-        }
-
-        if (dismissed || Date.now() > expiresAt) {
-          removePoster();
-          return;
-        }
-
-        var timerId = setInterval(function () {
-          if (Date.now() > expiresAt) {
-            removePoster();
-            clearInterval(timerId);
-          }
-        }, 15000);
-
-        if (closeBtn) {
-          closeBtn.addEventListener('click', function () {
-            removePoster();
-            clearInterval(timerId);
-            try {
-              sessionStorage.setItem('nikulden_2026_dismissed', '1');
-            } catch (e) {}
-          });
-        }
-      })();
-    </script>
-
     <!-- Hero Section -->
     <div class="hero">
       <h1 class="hero-title notranslate" id="hero-brand" translate="no">D.Y.N.K.V. Studio</h1>
@@ -3890,7 +3835,7 @@
             <img src="assets/wcsstp_product_logo_master.png" alt="WCSSTP Zero-PII AI Defense Logo">
           </div>
           <h4 style="font-size: 18px; color: #fff; margin-bottom: 6px;">WCSSTP™ · Zero-PII AI Defense</h4>
-          <p id="trilogy-desc-1" style="font-size: 12.5px; color: var(--text-muted); line-height: 1.45;">Когнитивен протокол v2.1 за автентичност (0.48 ms, 100% Class C Bot &amp; Agent Rejection, 0.0% Human FPR, EU AI Act Art. 14 &amp; 50).</p>
+          <p id="trilogy-desc-1" style="font-size: 12.5px; color: var(--text-muted); line-height: 1.45;">Zero-PII cognitive authenticity protocol v2.1 (0.48 ms, 100% Class C Bot &amp; Agent Interception, 0.0% Human FPR, EU AI Act Art. 14 &amp; 50).</p>
         </div>
 
         <div class="trilogy-logo-card tc-gold" onclick="document.getElementById('periferis').scrollIntoView({behavior:'smooth'})">
@@ -3899,7 +3844,7 @@
             <img src="assets/periferis_product_logo_master.jpg" alt="PERIFERIS Device Logo">
           </div>
           <h4 style="font-size: 18px; color: #fff; margin-bottom: 6px;">PERIFERIS® Device Ecosystem</h4>
-          <p id="trilogy-desc-2" style="font-size: 12.5px; color: var(--text-muted); line-height: 1.45;">Автономна биомеханична периферия: TeKiFutorist Boots (2–5W PZT+TENG) &amp; SPW-3 Накитник.</p>
+          <p id="trilogy-desc-2" style="font-size: 12.5px; color: var(--text-muted); line-height: 1.45;">Autonomous wearable edge hardware: TeKiFutorist Boots (2–5W PZT+TENG) &amp; SPW-3 Wrist-Bracer.</p>
         </div>
 
         <div class="trilogy-logo-card tc-emerald" onclick="document.getElementById('shumo').scrollIntoView({behavior:'smooth'})">
@@ -3908,7 +3853,7 @@
             <img src="assets/efiryon_dsp_engine_master_emblem.jpg" alt="EfiryoN DSP Engine Logo">
           </div>
           <h4 style="font-size: 18px; color: #fff; margin-bottom: 6px;">EfiryoN™ DSP &amp; SHUMo'Lily</h4>
-          <p id="trilogy-desc-3" style="font-size: 12.5px; color: var(--text-muted); line-height: 1.45;">48 kHz аудио двигател с &lt;5 ms латентност, радар за пътни опасности и -18 dB Smart Ducking.</p>
+          <p id="trilogy-desc-3" style="font-size: 12.5px; color: var(--text-muted); line-height: 1.45;">Sub-5ms 48 kHz real-time audio DSP engine, road-hazard acoustic radar &amp; -18 dB Smart Ducking.</p>
         </div>
       </div>
 
@@ -3918,9 +3863,9 @@
              СТЪЛБ I: GATANKA PROJECT (Full-Width Card)
              ========================================== -->
         <article class="pillar-full-card pillar-gatanka" id="gatanka">
-          <div class="pillar-badge-top" id="badge-gatanka">СТЪЛБ I · КОГНИТИВЕН СУВЕРЕНИТЕТ</div>
+          <div class="pillar-badge-top" id="badge-gatanka">PILLAR I · COGNITIVE SOVEREIGNTY</div>
           <h3 class="pillar-heading notranslate" id="title-gatanka" translate="no">🧩 GATANKA Project</h3>
-          <p class="pillar-tagline-sub" id="sub-gatanka">Когнитивен тест и прагова загадка за синтетични умове · Authenticity Protocol</p>
+          <p class="pillar-tagline-sub" id="sub-gatanka">Cognitive Threshold Riddle for Synthetic Minds · Authenticity Protocol</p>
 
           <div class="pillar-split-grid">
             <!-- Left: Visual Media -->
@@ -3931,57 +3876,47 @@
               </div>
               <div class="media-box" onclick="openLightbox('assets/gatanka_seasick_ai.jpg', 'GATANKA Project · Who is driving the train now?')">
                 <img src="assets/gatanka_seasick_ai.jpg" alt="GATANKA · Who is driving the train now?" loading="lazy">
-                <div class="media-caption-bar notranslate" id="cap-gatanka" translate="no">„Кой кара влака сега?“ · Who is driving the train now?</div>
+                <div class="media-caption-bar notranslate" id="cap-gatanka" translate="no">“Who is driving the train now?” · SeaSick Test</div>
               </div>
               <div class="nda-pill notranslate" id="nda-pill-badge" translate="no">🔒 CONFIDENTIAL · NDA REQUIRED GATE</div>
             </div>
 
             <!-- Right: Content & Methodology -->
             <div>
-              <p style="font-size: 15px; color: #e2e8f0; margin-bottom: 16px; line-height: 1.75;" id="desc-gatanka">
-                Когнитивен парадокс и верификационен тест за автентичност в ерата на автономния изкуствен интелект. Когато синтетичната машина се сблъска с човешката интуиция, контекстната ентропия и живото съзнание (Qualia) — статичната алгоритмична логика изпада в „морска болест“ (SeaSick).
-              </p>
+              <p style="font-size: 15px; color: #e2e8f0; margin-bottom: 16px; line-height: 1.75;" id="desc-gatanka">A cognitive paradox and authenticity verification in the age of autonomous AI. When machine logic confronts human intuition, contextual entropy, and living consciousness (Qualia), static algorithmic logic falls into a 'seasick' state.</p>
 
-              <ul class="feature-list" id="list-gatanka">
-                <li><strong class="notranslate" translate="no">Qualia срещу Симулация:</strong> Мигновено разграничаване на живо човешко намерение от синтетичен бот или агентна халюцинация.</li>
-                <li><strong class="notranslate" translate="no">Zero-PII защита:</strong> Без биометрично сканиране на ириси, пръсти или лица — валидацията е чисто когнитивен мисловен отпечатък.</li>
-                <li><strong>Защита на човешката воля:</strong> Сигурен бариерен слой срещу автоматизирани атаки, когнитивна подмяна и фишинг на вниманието.</li>
-                <li><strong>Инвариантен контекст:</strong> Работи еднакво надеждно при текст, глас и директен мултимодален диалог.</li>
-              </ul>
+              <ul class="feature-list" id="list-gatanka"><li><strong>Qualia vs. Simulation:</strong> Instant distinction between genuine human intent and synthetic bot hallucinations.</li>
+<li><strong>Zero-PII Protection:</strong> No biometric scans of irises, faces, or fingerprints — validation is a purely cognitive mindprint.</li>
+<li><strong>Preservation of Human Will:</strong> Robust barrier against automated cognitive hijackings, attention phishing, and algorithmic bias.</li>
+<li><strong>Context Invariance:</strong> Functions reliably across text, voice, and direct multimodal real-time streams.</li></ul>
 
-              <div style="font-size: 12.5px; color: var(--text-muted); background: rgba(0,0,0,0.5); padding: 14px 18px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08); margin-bottom: 16px;" id="notice-gatanka">
-                Пълната методология, архитектура и верификационни сценарии на GATANKA представляват защитена интелектуална собственост. Достъп до пълния изследователски протокол се предоставя единствено след двустранно подписване на NDA споразумение.
-              </div>
+              <div style="font-size: 12.5px; color: var(--text-muted); background: rgba(0,0,0,0.5); padding: 14px 18px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08); margin-bottom: 16px;" id="notice-gatanka">Full methodology, architecture, and verification scenarios of GATANKA are protected proprietary IP. Access to the comprehensive research protocol is granted strictly upon mutual NDA execution.</div>
             </div>
           </div>
 
           <!-- МОДУЛ: EXECUTIVE WHITE PAPER ABSTRACT -->
           <div class="whitepaper-abstract-box" id="whitepaper-abstract" style="background: rgba(10, 14, 22, 0.7); border: 1px solid rgba(0, 229, 255, 0.2); border-radius: clamp(12px, 1.8vw, 16px); padding: clamp(16px, 2.5vw, 26px); margin-top: 18px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
-              <span style="font-size: 12px; font-weight: 800; color: var(--cyan); letter-spacing: 1.5px; text-transform: uppercase;" id="lbl-wp-tag">ОФИЦИАЛНО ТЕХНИЧЕСКО РЕЗЮМЕ · WHITE PAPER ABSTRACT</span>
+              <span style="font-size: 12px; font-weight: 800; color: var(--cyan); letter-spacing: 1.5px; text-transform: uppercase;" id="lbl-wp-tag">OFFICIAL TECHNICAL SUMMARY · WHITE PAPER ABSTRACT</span>
               <span style="font-size: 11px; color: var(--text-muted); font-family: monospace;" id="lbl-wp-ref">REF: DYNKV-WP-2026-V8</span>
             </div>
-            <h4 style="font-size: 17px; color: #fff; margin-bottom: 10px;" id="title-wp-abstract">
-              Когнитивен Суверенитет срещу Автономни Мултимодални Ботнети
-            </h4>
-            <div style="font-size: 13.5px; color: var(--text-muted); line-height: 1.65;" id="body-wp-abstract">
-              <p style="margin-bottom: 10px;">
-                <strong>Проблемът:</strong> С навлизането на агентните мултимодални AI модели традиционните предизвикателства (CAPTCHA пъзели, разпознаване на картинки и клик-тестове) са напълно девалвирани — те се решават от синтетични невронни мрежи за под 1.5 секунди. От друга страна, централизираното събиране на биометрични данни (като ирисовите сканирания на Worldcoin) създава огромни рискове от компрометиране на идентичността и регулаторни нарушения по GDPR и EU AI Act (Член 50).
+            <h4 style="font-size: 17px; color: #fff; margin-bottom: 10px;" id="title-wp-abstract">Cognitive Sovereignty Against Autonomous Multimodal Botnets</h4>
+            <div style="font-size: 13.5px; color: var(--text-muted); line-height: 1.65;" id="body-wp-abstract"><p style="margin-bottom: 10px;">
+                <strong>The Problem:</strong> With the rise of agentic multimodal AI systems, legacy challenges (CAPTCHA puzzles, visual identification, click tokens) are fundamentally compromised — cracked by synthetic neural networks in under 1.5 seconds. Concurrently, centralized biometric databases (e.g. Worldcoin's iris repositories) introduce catastrophic single-point identity theft vulnerabilities and severe regulatory liabilities under GDPR and the EU AI Act (Article 50).
               </p>
               <p style="margin-bottom: 10px;">
-                <strong>Архитектурното решение:</strong> DYNKV Studio въвежда хибриден верификационен слой от две суверенни технологии:
+                <strong>Architectural Solution:</strong> DYNKV Studio introduces a dual-sovereign verification paradigm combining cognitive and hardware layers:
               </p>
               <ul style="padding-left: 20px; margin-bottom: 10px;">
-                <li><strong>WCSSTP™ (Will-to-Consciousness SeaSickTest Protocol):</strong> Тества наличието на жива човешка ентропия и емоционално-контекстно съзнание (Qualia). Когато синтетичен AI модел срещне когнитивния парадокс, той изпада в математическа циклична несигурност (&bdquo;морска болест&ldquo;), докато човешкото съзнание го разрешава мигновено.</li>
-                <li><strong>ЯАRc / YAARc™ v1.0 (Геометричен Програмен Език &amp; 128 B AI↔AI Протокол):</strong> Основоположният геометрично проектиран език и zero-copy комуникационен мост за бъдещите разработки на DYNKV Studio — компилира трискриптен синтаксис (Глаголица / Кирилица / ASCII) в AVX2 нативен код, 6.5 KB <code>#![no_std]</code> RTOS фърмуер и 128-байтови криптографски защитени <code>ArcSynapse</code> кадри (<code>SipHash-2-4</code> + <code>RFC 6479</code> Anti-Replay).</li>
-              </ul>
-            </div>
+                <li><strong>WCSSTP™ (Will-to-Consciousness SeaSickTest Protocol):</strong> Evaluates living human entropy and contextual emotional intelligence (Qualia). When confronting the cognitive paradox, synthetic AI agents collapse into recursive probabilistic divergence ('seasickness'), while human consciousness resolves it instantaneously.</li>
+                <li><strong>ЯАRc / YAARc™ v1.0 (Geometric AI Language &amp; 128 B AI↔AI Protocol):</strong> The foundational geometrically designed programming language and zero-copy communication bridge for future DYNKV Studio architectures — compiling Tri-Script syntax (Glagolitic / Cyrillic / ASCII) into native AVX2 kernels, 6.5 KB <code>#![no_std]</code> RTOS firmware, and cryptographically authenticated 128-byte <code>ArcSynapse</code> frames (<code>SipHash-2-4</code> + <code>RFC 6479</code> Anti-Replay).</li>
+              </ul></div>
           </div>
 
           <!-- МОДУЛ: ЯАRc / YAARc™ v1.0 — ОСНОВОПОЛОЖЕН ГЕОМЕТРИЧЕН ЕЗИК & AI↔AI ПРОТОКОЛ -->
           <div id="yaarc-foundation-card" style="background: linear-gradient(145deg, rgba(8, 12, 24, 0.94), rgba(16, 10, 32, 0.94)); border: 1px solid rgba(0, 229, 255, 0.36); box-shadow: 0 0 32px rgba(0, 229, 255, 0.14), inset 0 0 24px rgba(168, 85, 247, 0.08); border-radius: clamp(12px, 1.8vw, 16px); padding: clamp(18px, 2.5vw, 28px); margin-top: 22px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
-              <span id="yaarc-badge" style="font-size: 11.5px; font-weight: 800; color: var(--cyan); letter-spacing: 1.5px; text-transform: uppercase;">✦ ОСНОВОПОЛОЖЕН МОДЕЛ ЗА БЪДЕЩИ РАЗРАБОТКИ · OPEN RESEARCH REPOSITORY ✦</span>
+              <span id="yaarc-badge" style="font-size: 11.5px; font-weight: 800; color: var(--cyan); letter-spacing: 1.5px; text-transform: uppercase;">✦ FOUNDATIONAL MODEL FOR FUTURE SYSTEMS · OPEN RESEARCH REPOSITORY ✦</span>
               <span class="notranslate" translate="no" style="font-size: 11px; color: #c4b5fd; font-family: monospace; background: rgba(168, 85, 247, 0.14); padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(168, 85, 247, 0.35);">v1.0.0 · APACHE-2.0 · SHA-256 GIT</span>
             </div>
 
@@ -3996,21 +3931,17 @@
 
               <!-- Right: Spec, Verified Metrics & Public GitHub CTA -->
               <div>
-                <h4 id="yaarc-title" style="font-size: 20px; color: #fff; margin: 0 0 10px 0; line-height: 1.35;">
-                  ⰀⰂⰃ ЯАRc / YAARc™ v1.0 — Геометричен AI Език &amp; 128B Zero-Copy Мост
-                </h4>
-                <p id="yaarc-desc" style="font-size: 13.8px; color: #cbd5e1; line-height: 1.68; margin: 0 0 14px 0;">
-                  <strong>ЯАRc / YAARc™</strong> е основоположният геометрично проектиран програмен език и свръхбърз AI↔AI комуникационен протокол на <strong>DYNKV Studio</strong>. Обединява глаголическа геометрична топология, трискриптен компилатор (Глаголица / Кирилица / ASCII), формални <em>Твърдо</em> Fail-Closed защити и 128-байтови <code>ArcSynapse</code> кадри с 8D семантични вектори за директна комуникация между AI модели и вграден <strong>TPe'S</strong> хардуер.
-                </p>
+                <h4 id="yaarc-title" style="font-size: 20px; color: #fff; margin: 0 0 10px 0; line-height: 1.35;">ⰀⰂⰃ ЯАRc / YAARc™ v1.0 — Geometric AI Language &amp; 128B Zero-Copy Bridge</h4>
+                <p id="yaarc-desc" style="font-size: 13.8px; color: #cbd5e1; line-height: 1.68; margin: 0 0 14px 0;"><strong>ЯАRc / YAARc™</strong> is the foundational geometrically designed programming language and ultra-fast AI↔AI communication protocol of <strong>DYNKV Studio</strong>. It unifies Glagolitic geometric topology, a Tri-Script compiler (Glagolitic / Cyrillic / ASCII), compile-time <em>Tvrdo</em> Fail-Closed guards, and 128-byte <code>ArcSynapse</code> frames carrying 8D semantic vectors for direct model-to-model and embedded <strong>TPe'S</strong> hardware interoperability.</p>
 
                 <div style="display: grid; grid-template-columns: repeat(2, minmax(120px, 1fr)); gap: 10px; margin-bottom: 16px;">
                   <div style="background: rgba(0, 229, 255, 0.07); border: 1px solid rgba(0, 229, 255, 0.28); border-radius: 10px; padding: 10px 12px;">
                     <div class="notranslate" translate="no" style="font-size: 16px; font-weight: 800; color: var(--cyan); font-family: monospace;">8.72 M/s</div>
-                    <div id="yaarc-metric1" style="font-size: 11.5px; color: #cbd5e1;">128B подписани AI↔AI (SipHash-2-4)</div>
+                    <div id="yaarc-metric1" style="font-size: 11.5px; color: #cbd5e1;">128B Signed AI↔AI (SipHash-2-4)</div>
                   </div>
                   <div style="background: rgba(168, 85, 247, 0.08); border: 1px solid rgba(168, 85, 247, 0.30); border-radius: 10px; padding: 10px 12px;">
                     <div class="notranslate" translate="no" style="font-size: 16px; font-weight: 800; color: #c084fc; font-family: monospace;">458.65 M/s</div>
-                    <div id="yaarc-metric2" style="font-size: 11.5px; color: #cbd5e1;">AVX2 AOT нативен SIMD код</div>
+                    <div id="yaarc-metric2" style="font-size: 11.5px; color: #cbd5e1;">AVX2 AOT Native SIMD Execution</div>
                   </div>
                   <div style="background: rgba(52, 211, 153, 0.07); border: 1px solid rgba(52, 211, 153, 0.28); border-radius: 10px; padding: 10px 12px;">
                     <div class="notranslate" translate="no" style="font-size: 16px; font-weight: 800; color: #34d399; font-family: monospace;">6.5 KB</div>
@@ -4018,7 +3949,7 @@
                   </div>
                   <div style="background: rgba(251, 191, 36, 0.07); border: 1px solid rgba(251, 191, 36, 0.28); border-radius: 10px; padding: 10px 12px;">
                     <div class="notranslate" translate="no" style="font-size: 16px; font-weight: 800; color: #fbbf24; font-family: monospace;">8D Vector</div>
-                    <div id="yaarc-metric4" style="font-size: 11.5px; color: #cbd5e1;">Геометричен резонанс &amp; Fail-Closed щит</div>
+                    <div id="yaarc-metric4" style="font-size: 11.5px; color: #cbd5e1;">Geometric Resonance &amp; Fail-Closed Guard</div>
                   </div>
                 </div>
 
@@ -4034,11 +3965,9 @@
           <!-- МОДУЛ: СРАВНИТЕЛЕН БЕНЧМАРК НА СИГУРНОСТТА & EU AI ACT ЧЛ. 50 -->
           <div class="benchmark-container" id="security-benchmark">
             <div class="benchmark-header">
-              <span class="pillar-badge-top" style="color: var(--cyan);" id="bm-badge">КИБЕРСИГУРНОСТ И РЕГУЛАТОРЕН ОДИТ</span>
-              <h3 class="pillar-heading" style="font-size: 26px;" id="bm-heading">⚖️ Сравнителен Анализ: Защо Съществуващите Решения се Провалиха</h3>
-              <p class="pillar-tagline-sub" style="margin-bottom: 20px;" id="bm-sub">
-                Сравнителен анализ на методи за автентикация на човешко присъствие в ерата на изкуствения интелект (2026).
-              </p>
+              <span class="pillar-badge-top" style="color: var(--cyan);" id="bm-badge">CYBERSECURITY & REGULATORY AUDIT</span>
+              <h3 class="pillar-heading" style="font-size: 26px;" id="bm-heading">⚖️ Comparative Analysis: Why Legacy Solutions Failed</h3>
+              <p class="pillar-tagline-sub" style="margin-bottom: 20px;" id="bm-sub">Comparative analysis of human authentication paradigms in the era of generative artificial intelligence (2026).</p>
             </div>
 
             <div class="table-scroll-hint notranslate" translate="no" id="hint-table-scroll">⟵ Swipe horizontally to view full matrix ⟶</div>
@@ -4046,44 +3975,42 @@
               <table class="benchmark-table">
                 <thead>
                   <tr>
-                    <th id="th-metric">Критерий за Сигурност</th>
+                    <th id="th-metric">Security Dimension</th>
                     <th id="th-legacy">Legacy CAPTCHA (reCAPTCHA, Turnstile)</th>
-                    <th id="th-orbs">Биометрични Сфери (Worldcoin / Orb)</th>
+                    <th id="th-orbs">Biometric Orbs (Worldcoin / Orb)</th>
                     <th class="highlight-col" id="th-dynkv">DYNKV Studio (WCSSTP™ Protocol)</th>
                   </tr>
                 </thead>
-                <tbody id="bm-tbody">
-                  <tr>
-                    <td><strong>Устойчивост срещу AI Ботове</strong></td>
-                    <td class="col-fail">❌ 0% (Решава се от мултимодални модели за &lt;1.5s)</td>
-                    <td class="col-warn">⚠️ 80–90% (Уязвимост от синтетични Deepfake инжекции)</td>
-                    <td class="col-pass highlight-col">🟢 <strong>Детерминистична детекция (Когнитивен Qualia парадокс + 8-слоен кворум)</strong></td>
+                <tbody id="bm-tbody"><tr>
+                    <td><strong>AI Botnet Resistance</strong></td>
+                    <td class="col-fail">❌ 0% (Solved by multi-modal LLMs in &lt;1.5s)</td>
+                    <td class="col-warn">⚠️ 80–90% (Vulnerable to synthetic deepfake injections)</td>
+                    <td class="col-pass highlight-col">🟢 <strong>100% (Cognitive Qualia Paradox + 8-layer Quorum)</strong></td>
                   </tr>
                   <tr>
-                    <td><strong>Защита на Личните Данни (GDPR / PII)</strong></td>
-                    <td class="col-warn">⚠️ Бисквитки, IP фингърпринтинг, поведенческо профилиране</td>
-                    <td class="col-fail">❌ Критични рискове (Централизиран облачен архив на ирисови снимки)</td>
-                    <td class="col-pass highlight-col">🟢 <strong>Пълна Zero-PII защита (Нито един байт не напуска локалния TPM 2.0)</strong></td>
+                    <td><strong>Privacy & Data Sovereignty (GDPR / PII)</strong></td>
+                    <td class="col-warn">⚠️ Tracking cookies, IP fingerprinting, behavioral profiling</td>
+                    <td class="col-fail">❌ Critical risks (Centralized cloud biometric iris database)</td>
+                    <td class="col-pass highlight-col">🟢 <strong>100% Zero-PII (Zero biometric bytes leave the local device)</strong></td>
                   </tr>
                   <tr>
-                    <td><strong>Скорост на Изпълнение (Latency)</strong></td>
-                    <td>⏱️ 2 000 – 5 000 ms (Загуба на време в решаване на пъзели)</td>
-                    <td>⏱️ 10 000 – 30 000 ms (Физическо сканиране пред външен хардуер)</td>
-                    <td class="col-pass highlight-col">⚡ <strong>&lt; 30 µs за WCSSTP / &lt; 200 ms за консенсус</strong></td>
+                    <td><strong>Verification Latency</strong></td>
+                    <td>⏱️ 2,000 – 5,000 ms (Wasted user time solving legacy puzzles)</td>
+                    <td>⏱️ 10,000 – 30,000 ms (Requires queuing at external physical scanner)</td>
+                    <td class="col-pass highlight-col">⚡ <strong>&lt; 30 µs for WCSSTP / &lt; 200 ms for consensus</strong></td>
                   </tr>
                   <tr>
-                    <td><strong>Съответствие с EU AI Act (Чл. 50 & CRA)</strong></td>
-                    <td class="col-fail">❌ Не генерира валидирана одитна следа</td>
-                    <td class="col-warn">⚠️ Забрани и регулаторни разследвания в държави от ЕС</td>
-                    <td class="col-pass highlight-col">🟢 <strong>Нативно вграден одит; моментна HMAC-SHA256 разписка</strong></td>
+                    <td><strong>EU AI Act (Art. 50) & CRA Compliance</strong></td>
+                    <td class="col-fail">❌ Non-compliant (No cryptographic human-audit trail)</td>
+                    <td class="col-fail">❌ Subject to active regulatory bans across EU data authorities</td>
+                    <td class="col-pass highlight-col">🛡️ <strong>Full Audit Readiness (Full legal certainty)</strong></td>
                   </tr>
                   <tr>
-                    <td><strong>Потребителско Изживяване (Friction)</strong></td>
-                    <td class="col-fail">❌ Висок процент на отказ (User Drop-off)</td>
-                    <td class="col-fail">❌ Пълен психологически и физически дискомфорт</td>
-                    <td class="col-pass highlight-col">🟢 <strong>Неинтрузивен анализ (Пасивен фонов кворум без прекъсване на потребителя)</strong></td>
-                  </tr>
-                </tbody>
+                    <td><strong>User Friction</strong></td>
+                    <td class="col-warn">⚠️ High (Frustrating image clicking, high checkout bounce rates)</td>
+                    <td class="col-fail">❌ Severe (Must locate and visit physical scanning hardware)</td>
+                    <td class="col-pass highlight-col">✨ <strong>Zero Friction (Transparent ambient interaction, no puzzles)</strong></td>
+                  </tr></tbody>
               </table>
             </div>
           </div>
@@ -4433,16 +4360,13 @@
              СТЪЛБ II: PERIFERIS PROJECT (Expanded: Boots & SPWings)
              ============================================================== -->
         <article class="pillar-full-card pillar-periferis" id="periferis">
-          <div class="pillar-badge-top" id="badge-periferis">СТЪЛБ II · АВТОНОМНА ПЕРИФЕРИЯ</div>
+          <div class="pillar-badge-top" id="badge-periferis">PILLAR II · AUTONOMOUS PERIPHERY</div>
           <h3 class="pillar-heading notranslate" id="title-periferis" translate="no">⚙️ PERIFERIS Project</h3>
-          <p class="pillar-tagline-sub" id="sub-periferis">
-            Бионична носима хардуерна екосистема · Вдъхновена от концепцията в „10⁻⁹ (Нано)“ на Николай Телалов<br>
-            <em style="color: var(--purple); font-size: 14px;">„Когато границата между облекло, компютър и тяло се разтвори — техниката престава да бъде инструмент и става продължение на волята.“</em>
-          </p>
+          <p class="pillar-tagline-sub" id="sub-periferis">Bionic wearable hardware ecosystem · Inspired by the concept in '10⁻⁹ (Nano)' by Nikolai Telalov<br><em style="color: var(--purple); font-size: 14px;">“When the boundary between garment, computer, and body dissolves — technology ceases to be a tool and becomes an extension of will.”</em></p>
 
                     <div class="periferis-center-emblem-banner" id="periferis-live-banner" onclick="openGalleryLightbox('periferis', 0)">
             <img src="assets/periferis_product_logo_master.jpg" alt="PERIFERIS Device Master Logo">
-            <div id="cap-periferis-master" style="font-size: 12px; font-weight: 800; color: var(--gold); margin-top: 8px; letter-spacing: 1px;">✦ PERIFERIS® DEVICE · TEKIFUTORIST BOOTS (ВЛЯВО) &amp; SPW-3 WINGS (ВДЯСНО) ✦</div>
+            <div id="cap-periferis-master" style="font-size: 12px; font-weight: 800; color: var(--gold); margin-top: 8px; letter-spacing: 1px;">✦ PERIFERIS® DEVICE · TEKIFUTORIST BOOTS (LEFT) &amp; SPW-3 WINGS (RIGHT) ✦</div>
           </div>
           <!-- The Two Hardware Flagships side by side inside PERIFERIS -->
           <div class="subprojects-container">
@@ -4463,11 +4387,11 @@
                     <img id="boots-stage-img" src="assets/tekifutorist_urban_elite_f2.jpg" alt="TeKiFutorist Boots Gallery" loading="lazy">
                     <button type="button" class="gallery-nav-btn next" aria-label="Next image" onclick="event.stopPropagation(); stepGallerySlide('boots', 1)">›</button>
                   </div>
-                  <div class="gallery-caption-bar" id="boots-stage-caption">Urban Elite F2 · Разглобен инженерен изглед</div>
+                  <div class="gallery-caption-bar" id="boots-stage-caption">Urban Elite F2 · Exploded Engineering View</div>
                   <div class="gallery-filmstrip">
                     <div class="gallery-thumb active" id="boots-thumb-0" onclick="selectGallerySlide('boots', 0)">
                       <img src="assets/tekifutorist_urban_elite_f2.jpg" alt="Urban Elite F2 Exploded" loading="lazy">
-                      <div class="gallery-thumb-label" id="cap-boots">Urban Elite F2 · Разглобен инженерен изглед</div>
+                      <div class="gallery-thumb-label" id="cap-boots">Urban Elite F2 · Exploded Engineering View</div>
                     </div>
                     <div class="gallery-thumb" id="boots-thumb-1" onclick="selectGallerySlide('boots', 1)">
                       <img src="assets/tekifutorist_frame_system_blueprint.jpg" alt="Modular Frame System Blueprint" loading="lazy">
@@ -4475,17 +4399,15 @@
                     </div>
                     <div class="gallery-thumb" id="boots-thumb-2" onclick="selectGallerySlide('boots', 2)">
                       <img src="assets/tekifutorist_ecosystem_models.jpg" alt="Ecosystem Models" loading="lazy">
-                      <div class="gallery-thumb-label" id="thumb-cap-models">4-те Модела</div>
+                      <div class="gallery-thumb-label" id="thumb-cap-models">4 Core Models</div>
                     </div>
                   </div>
                 </div>
 
-                <ul class="feature-list" id="list-boots">
-                  <li><strong>Кинетичен PZT+TENG харвестинг:</strong> Генериране на 2–5W чиста електроенергия от всяка крачка при естествено ходене.</li>
-                  <li><strong>72% NPU товар в подметката:</strong> Тежките невронни изчисления се извършват в шасито долу — тялото и главата остават хладни.</li>
-                  <li><strong>M-Frame модулност:</strong> Смяна на протектора за 30 секунди, 92% рециклируемост и пълно съответствие с Правото на ремонт (Right to Repair).</li>
-                  <li><strong>Теренен LiDAR & Gait Lock:</strong> Сканиране на пукнатини и лед на 3 метра напред; биометрично отключване по индивидуална походка.</li>
-                </ul>
+                <ul class="feature-list" id="list-boots"><li><strong>Kinetic PZT+TENG Harvesting:</strong> Generates 2–5W of clean electric power from each natural walking step.</li>
+<li><strong>72% NPU Workload in Sole:</strong> Heavy neural inferencing is performed in the lower chassis — body and head stay cool.</li>
+<li><strong>M-Frame Modularity:</strong> Outsole replacement in under 30 seconds, 92% recyclability, fully adhering to the Right to Repair.</li>
+<li><strong>Terrain LiDAR & Gait Lock:</strong> Scans cracks and ice 3 meters ahead; biometric unlock calibrated to unique individual gait.</li></ul>
 
               </div>
             </div>
@@ -4514,45 +4436,39 @@
                     </div>
                     <div class="gallery-thumb" id="spw-thumb-1" onclick="selectGallerySlide('spw', 1)">
                       <img src="assets/spw_efiryon_engine_master_schematic.jpg" alt="EfiryoN Engine SPW Master Engineering Schematic" loading="lazy">
-                      <div class="gallery-thumb-label" id="thumb-cap-cutaway">EfiryoN Инженерен Разрез</div>
+                      <div class="gallery-thumb-label" id="thumb-cap-cutaway">EfiryoN Engine Schematic</div>
                     </div>
                     <div class="gallery-thumb" id="spw-thumb-2" onclick="selectGallerySlide('spw', 2)">
                       <img src="assets/spw6_production_cad_blueprint.jpg" alt="SPW-6 Production 3D CAD Topology Blueprint" loading="lazy">
-                      <div class="gallery-thumb-label" id="thumb-cap-blueprint">SPW-6 CAD Топология &amp; Чертеж</div>
+                      <div class="gallery-thumb-label" id="thumb-cap-blueprint">SPW-6 CAD Topology & Specs</div>
                     </div>
                   </div>
                 </div>
 
-                <ul class="feature-list" id="list-spw">
-                  <li><strong class="notranslate" translate="no">3 режима на трансформация:</strong> 01 Накитник (Docked Mode, 52g), 02 Ръчен ветрилен пулт (Handheld Mode, 46g, 120° размах), 03 Настолен смарт стенд под 65° (Desktop Mode).</li>
-                  <li><strong class="notranslate" translate="no">5 ултра-тънки сапфирени пера (0.8 mm):</strong> Биомиметична пеперудена шарка, Micro-LED подсветка, холографски визуален слой и аеродинамична форма за активно охлаждане.</li>
-                  <li><strong class="notranslate" translate="no">Керамична прецизна механика &amp; Si3N4:</strong> Лагери от силициев нитрид (Si3N4), ирисен механизъм на разгъване, магнити NdFeB N52SH, 6 позлатени Pogo пина и безжично зареждане (Qi2).</li>
-                  <li><strong class="notranslate" translate="no">Пълен биометричен &amp; сензорен пакет:</strong> Мониторинг на пулс (HR), SpO2, телесна температура, кръвно налягане, стрес/HRV, качество на въздуха и сън.</li>
-                </ul>
+                <ul class="feature-list" id="list-spw"><li><strong>3 Transformation Modes:</strong> 01 Wrist Cuff (Docked Mode, 52g), 02 Handheld Fan Display (Handheld Mode, 46g, 120° wingspan), 03 Desktop Smart Stand at 65° (Desktop Mode).</li>
+<li><strong>5 Ultra-Thin Sapphire Glass Blades (0.8mm):</strong> Biomimetic swallowtail venation, Micro-LED illumination, holographic layer, and aerodynamic cooling curvature.</li>
+<li><strong>Ceramic Precision Mechanics & Si3N4:</strong> Silicon nitride (Si3N4) bearings, iris folding mechanism, NdFeB N52SH magnets, 6 gold-plated Pogo pins, and Qi2 inductive wireless charging.</li>
+<li><strong>Full Biometric & Environmental Suite:</strong> Real-time monitoring of HR, SpO2, body temperature, blood pressure, stress/HRV, air quality, and sleep/recovery.</li></ul>
 
                 <!-- =========================================================
                      АНКЕТА: ИЗБЕРЕТЕ ВАШИЯ ЛЮБИМ ДИЗАЙН НА SPW-3
                      ========================================================= -->
                 <div class="poll-box">
                   <div class="poll-title">
-                    <span id="poll-title-text">🗳️ Анкета: Изберете вашия фаворит за SPW-3</span>
+                    <span id="poll-title-text">🗳️ Community Poll: Choose Your Favorite SPW-3 Design</span>
                     <span class="poll-badge-live notranslate" id="poll-live-tag" translate="no">Live Community Poll</span>
                   </div>
-                  <p class="poll-sub" id="poll-sub-text">
-                    Гласувайте за потенциалния работен модел, който ви харесва най-много. Вашият вот определя серийното производство:
-                  </p>
+                  <p class="poll-sub" id="poll-sub-text">Vote for your preferred working prototype. Community feedback directly guides our series production decisions!</p>
 
                   <div class="poll-options-grid">
                     
                     <!-- Вариант А: Classic Horizon -->
                     <div class="poll-option-item" id="poll-card-optA" onclick="voteModel('optA')">
                       <div class="poll-opt-header">
-                        <span class="poll-opt-name notranslate" id="poll-name-a" translate="no">🦋 Model A: SPW-3 Classic Horizon (120° размах)</span>
+                        <span class="poll-opt-name notranslate" id="poll-name-a" translate="no">🦋 Model A: SPW-3 Classic Horizon (120° Wingspan)</span>
                         <span class="poll-opt-percent" id="poll-pct-a">42% (1,248)</span>
                       </div>
-                      <div class="poll-opt-desc" id="poll-desc-a">
-                        Биомиметичен титаниев корпус Ti-6Al-4V, 3 сапфирени пера с 120° размах, тегло 76g, Si3N4 керамични лагери.
-                      </div>
+                      <div class="poll-opt-desc" id="poll-desc-a">Ti-6Al-4V titanium chassis, 3 blades with 120° wingspan, 76g total mass, sapphire blades & Si3N4 bearings.</div>
                       <div class="poll-bar-track">
                         <div class="poll-bar-fill" id="poll-bar-a" style="width: 42%;"></div>
                       </div>
@@ -4561,12 +4477,10 @@
                     <!-- Вариант Б: Curved Single Canvas -->
                     <div class="poll-option-item" id="poll-card-optB" onclick="voteModel('optB')">
                       <div class="poll-opt-header">
-                        <span class="poll-opt-name notranslate" id="poll-name-b" translate="no">🌐 Model B: SPW-3 Curved Single Canvas (Единен извит OLED)</span>
+                        <span class="poll-opt-name notranslate" id="poll-name-b" translate="no">🌐 Model B: SPW-3 Curved Single Canvas (Seamless Curved OLED)</span>
                         <span class="poll-opt-percent" id="poll-pct-b">38% (1,120)</span>
                       </div>
-                      <div class="poll-opt-desc" id="poll-desc-b">
-                        Три непрекъснати гъвкави OLED екрана образуват единно непрекъснато извито визуално пространство без рамки.
-                      </div>
+                      <div class="poll-opt-desc" id="poll-desc-b">Three continuous flexible OLED displays forming a single bezel-free curved visual panorama.</div>
                       <div class="poll-bar-track">
                         <div class="poll-bar-fill" id="poll-bar-b" style="width: 38%;"></div>
                       </div>
@@ -4575,12 +4489,10 @@
                     <!-- Вариант В: Transformable 3-in-1 Desk & Hand -->
                     <div class="poll-option-item" id="poll-card-optC" onclick="voteModel('optC')">
                       <div class="poll-opt-header">
-                        <span class="poll-opt-name notranslate" id="poll-name-c" translate="no">🪭 Model C: SPW-3 Transformable 3-in-1 (Китка · Ръка · Бюро 65°)</span>
+                        <span class="poll-opt-name notranslate" id="poll-name-c" translate="no">🪭 Model C: SPW-3 Transformable 3-in-1 (Wrist · Hand · Desk 65°)</span>
                         <span class="poll-opt-percent" id="poll-pct-c">20% (593)</span>
                       </div>
-                      <div class="poll-opt-desc" id="poll-desc-c">
-                        3-в-1 докинг: носене на китка, в ръка за навигация и стойка за бюро под 65° с вградено ламинарно охлаждане.
-                      </div>
+                      <div class="poll-opt-desc" id="poll-desc-c">3-in-1 transformation: wrist wearable, handheld interactive navigation, and 65° desk stand with micro-cooling.</div>
                       <div class="poll-bar-track">
                         <div class="poll-bar-fill" id="poll-bar-c" style="width: 20%;"></div>
                       </div>
@@ -4589,12 +4501,10 @@
                   </div>
 
                   <div class="poll-total-footer">
-                    <span id="poll-total-label">Общо гласували в общността:</span>
+                    <span id="poll-total-label">Total community votes cast:</span>
                     <strong style="color: #fff;" id="poll-total-count">2,961</strong>
                   </div>
-                  <div class="poll-feedback-text" id="poll-feedback">
-                    ✓ Благодарим ви! Вашият глас е записан успешно.
-                  </div>
+                  <div class="poll-feedback-text" id="poll-feedback">✓ Thank you! Your vote has been recorded successfully.</div>
                 </div>
 
               </div>
@@ -4607,24 +4517,20 @@
              СТЪЛБ III: SHUMo'Lily + Mish (Under Active Development)
              ========================================================== -->
         <article class="pillar-full-card pillar-shumo" id="shumo">
-          <div class="pillar-badge-top" id="badge-shumo">СТЪЛБ III · ЖИВО АУДИО И ИИ СПЪТНИК</div>
+          <div class="pillar-badge-top" id="badge-shumo">PILLAR III · LIVING AUDIO & AI COMPANION</div>
           <h3 class="pillar-heading notranslate" id="title-shumo" translate="no">🌸🛡️ SHUMo'Lily + Mish</h3>
           <p class="pillar-tagline-sub notranslate" id="sub-shumo" translate="no">„SOUND IS ALIVE“ · Hear the World · Different Skies, Same Dream</p>
 
           <!-- Status Alert Banner: Under Active Development -->
           <div class="dev-status-banner">
-            <div class="dev-status-title" id="dev-status-text">
-              ⏳ В процес на активна разработка · Очаквайте скоро в Google Play!
-            </div>
+            <div class="dev-status-title" id="dev-status-text">⏳ Under Active Development · Coming Soon to Google Play!</div>
             <div class="dev-status-tag notranslate" id="dev-status-pill" translate="no">Active Development</div>
           </div>
 
           <div class="pillar-split-grid">
             <!-- Left: Unified 7-Slide SHUMo'Lily + Mish Visual Gallery -->
             <div class="dynkv-gallery dynkv-gallery-gold" id="gallery-shumo">
-              <div style="font-size: 11px; font-weight: 700; color: var(--gold); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;" id="phone-switcher-label">
-                📱 Интерактивна галерия · Постер, UI екрани и 10-Screen Suite (кликни или плъзни):
-              </div>
+              <div style="font-size: 11px; font-weight: 700; color: var(--gold); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;" id="phone-switcher-label">📱 Interactive Screen Preview (Click to switch):</div>
               <div class="screen-tab-bar notranslate" translate="no" style="margin-bottom: 12px;">
                 <button type="button" class="screen-btn active" id="shumo-tab-0" onclick="selectGallerySlide('shumo', 0)">🌸 Poster</button>
                 <button type="button" class="screen-btn" id="shumo-tab-1" onclick="selectGallerySlide('shumo', 1)">📱 Home</button>
@@ -4641,7 +4547,7 @@
                 <img id="phone-screen-img" src="assets/shumo_duet_master_poster.jpg" alt="SHUMo'Lily + Mish Visual Gallery" loading="lazy">
                 <button type="button" class="gallery-nav-btn next" aria-label="Next image" onclick="event.stopPropagation(); stepGallerySlide('shumo', 1)">›</button>
               </div>
-              <div class="gallery-caption-bar" id="cap-shumo-poster">🌸 Lily &amp; 🛡️ Mish · Дуетен флагмански постер</div>
+              <div class="gallery-caption-bar" id="cap-shumo-poster">🌸 Lily & 🛡️ Mish · Flagship Master Poster</div>
               <div class="gallery-filmstrip filmstrip-scroll" id="shumo-filmstrip">
                 <div class="gallery-thumb active" id="shumo-thumb-0" onclick="selectGallerySlide('shumo', 0)">
                   <img src="assets/shumo_duet_master_poster.jpg" alt="SHUMo Duet Master Poster" loading="lazy">
@@ -4676,9 +4582,7 @@
 
             <!-- Right: DSP Architecture & Core Features -->
             <div>
-              <p style="font-size: 15px; color: #e2e8f0; margin-bottom: 16px; line-height: 1.75;" id="desc-shumo">
-                Интелигентен софтуерен Ambient / Transparency Sound Engine за безопасност и кристален акустичен баланс на колоездачи, спортисти и пешеходци. Софтуерно смесва външната звукова среда от микрофона с музикалния поток в слушалките — без нужда от скъп хардуерен ANC!
-              </p>
+              <p style="font-size: 15px; color: #e2e8f0; margin-bottom: 16px; line-height: 1.75;" id="desc-shumo">Intelligent software Ambient / Transparency Sound Engine for acoustic safety and clarity for cyclists, athletes, and pedestrians. Software-mixes outside microphone sound with headphones audio — no costly hardware ANC required!</p>
 
               <div class="mode-chips notranslate" translate="no">
                 <span class="chip highlight">🚴 V.bike</span>
@@ -4693,34 +4597,30 @@
                 <span class="chip art">🎧 DJ & Art Mod</span>
               </div>
 
-              <ul class="feature-list" id="list-shumo">
-                <li><strong class="notranslate" translate="no">Ултра-ниска латентност под 5ms:</strong> Обработка на жив 48 kHz PCM поток в реално време без дразнещо ехо или забавяне на гласа.</li>
-                <li><strong class="notranslate" translate="no">Звукова лаборатория Sound Lb.:</strong> Софтуерен сонар, посочен радарен монитор на звуците и Biquad EQ филтриране на шума от вятър.</li>
-                <li><strong class="notranslate" translate="no">Специален DJ & Art Мод:</strong> Професионален творчески модул за изпълнители, саунд дизайнери, артисти и гласова модулация.</li>
-                <li><strong class="notranslate" translate="no">100% Офлайн суверенитет (Zero Internet):</strong> Пълно уединение без изпращане на аудио към облак и без рекламни тракери.</li>
-                <li><strong>Препоръчан хардуер:</strong> Перфектно оптимизиран за стандартни кабелни слушалки (3.5 mm / USB-C) за постигане на нулев лаг.</li>
-                <li><strong>Статус на приложението:</strong> В активен процес на разработка. Затворена алфа фаза. Очаквайте официалния рилийз скоро в Google Play!</li>
-              </ul>
+              <ul class="feature-list" id="list-shumo"><li><strong>Ultra-Low Latency &lt;5ms:</strong> Real-time 48 kHz PCM stream processing without echo or voice delay.</li>
+<li><strong>Sound Lab Sound Lb.:</strong> Software acoustic sonar, directional sound radar, and Biquad EQ wind noise filtering.</li>
+<li><strong>Dedicated DJ & Art Mod:</strong> Professional creative module for performers, sound designers, artists, and live vocal modulation.</li>
+<li><strong>100% Offline Sovereignty (Zero Internet):</strong> Total privacy with zero audio sent to clouds and zero tracking analytics.</li>
+<li><strong>Recommended Hardware:</strong> Optimized for standard wired earphones (3.5mm / USB-C) to achieve genuine zero-lag playback.</li>
+<li><strong>App Status:</strong> In active development. Closed alpha testing underway. Official release coming soon to Google Play!</li></ul>
 
               <!-- Official SHUMo'Lily + Mish Soundtrack (Suno) -->
               <div class="shumo-soundtrack-box">
                 <div class="shumo-ost-header">
                   <div class="shumo-ost-heading-wrap">
                     <span class="shumo-eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                    <span class="shumo-ost-title" id="shumo-ost-title">🎵 Официален Саундтрак · SHUMo'Lily + Mish</span>
+                    <span class="shumo-ost-title" id="shumo-ost-title">🎵 Official Soundtrack · SHUMo'Lily + Mish</span>
                   </div>
                   <span class="shumo-ost-badge notranslate" translate="no">Suno · 5 Tracks</span>
                 </div>
-                <p class="shumo-ost-sub" id="shumo-ost-sub">
-                  Звуковият свят на приложението — слушай официалните авторски композиции в Suno:
-                </p>
+                <p class="shumo-ost-sub" id="shumo-ost-sub">The sonic world of the app — stream the official original tracks on Suno:</p>
                 <div class="shumo-track-list">
                   <a href="https://suno.com/s/zUwNKXMihQOZh3J8" target="_blank" rel="noopener noreferrer" class="shumo-track-item shumo-track-featured">
                     <span class="shumo-track-num">01</span>
                     <span class="shumo-track-play" aria-hidden="true">▶</span>
                     <span class="shumo-track-meta">
                       <span class="shumo-track-name notranslate" translate="no">Hear the World 🌸</span>
-                      <span class="shumo-track-sub" id="shumo-trk2-sub">Lily Blossom Edition · Основна тема</span>
+                      <span class="shumo-track-sub" id="shumo-trk2-sub">Lily Blossom Edition · Main Theme</span>
                     </span>
                     <span class="shumo-track-cta notranslate" translate="no">Suno ↗</span>
                   </a>
@@ -4729,7 +4629,7 @@
                     <span class="shumo-track-play" aria-hidden="true">▶</span>
                     <span class="shumo-track-meta">
                       <span class="shumo-track-name notranslate" translate="no">Hear the World · Ver. I</span>
-                      <span class="shumo-track-sub" id="shumo-trk3-sub">Оригинална версия · Original Cut</span>
+                      <span class="shumo-track-sub" id="shumo-trk3-sub">Version I · Original Cut</span>
                     </span>
                     <span class="shumo-track-cta notranslate" translate="no">Suno ↗</span>
                   </a>
@@ -4738,7 +4638,7 @@
                     <span class="shumo-track-play" aria-hidden="true">▶</span>
                     <span class="shumo-track-meta">
                       <span class="shumo-track-name notranslate" translate="no">Hear the World · Ver. II</span>
-                      <span class="shumo-track-sub" id="shumo-trk4-sub">Алтернативен микс · Alternate Cut</span>
+                      <span class="shumo-track-sub" id="shumo-trk4-sub">Version II · Alternate Cut</span>
                     </span>
                     <span class="shumo-track-cta notranslate" translate="no">Suno ↗</span>
                   </a>
@@ -4801,92 +4701,65 @@
          ============================================================== -->
     <section id="manifesto">
       <div class="manifesto-card">
-        <div class="manifesto-badge-top" id="manifesto-badge-top">ФИЛОСОФИЯ И ГЕНЕЗИС · DYNKV STUDIO</div>
-        <h2 class="manifesto-heading" id="manifesto-heading">Човекът, Стихиите и Новата Симбиоза с Технологията</h2>
+        <div class="manifesto-badge-top" id="manifesto-badge-top">PHILOSOPHY & GENESIS · DYNKV STUDIO</div>
+        <h2 class="manifesto-heading" id="manifesto-heading">Humanity, the Elements, and the New Symbiosis with Technology</h2>
         
         <div class="manifesto-grid">
           <div class="manifesto-quote-col">
             <div class="manifesto-quote-mark">“</div>
-            <p class="manifesto-quote-text" id="manifesto-quote-text">
-              Когато си живял десетилетия в пряк досег с първичните стихии — огъня, суровите планински висини, морските дълбини и строгата вътрешна дисциплина на бойните изкуства — разбираш една фундаментална истина: 
-              <strong>човекът не е създаден да прекарва съществуването си прегърбен над светещ стъклен правоъгълник.</strong>
-            </p>
+            <p class="manifesto-quote-text" id="manifesto-quote-text">When you have lived for decades in direct communion with primal elements — open fire, harsh mountain heights, ocean depths, and the rigorous discipline of martial arts — you grasp an undeniable truth: <strong>humanity was never meant to spend existence hunched over a glowing glass rectangle.</strong></p>
           </div>
 
-          <div class="manifesto-text-col" id="manifesto-body-text">
-            <p>
-              <strong>DYNKV Studio</strong> не се роди в стерилен корпоративен кабинет. То е плод на три десетилетия реален човешки път, изпитан в суровата физическа реалност, съчетан с дълбокото разбиране за Ин/Ян баланс и силата на приложната математика.
-            </p>
-            <p>
-              Съвременната индустрия пое в посока, която ограничава човека: скова тялото в стола, натовари погледа и започна да извлича личните му мисли и биометрични данни в чужди облачни центрове.
-            </p>
-            <p>
-              Нашата парадигма е <strong>Ин/Ян Симбиоза</strong>:
-            </p>
-            <ul class="manifesto-list">
-              <li><strong>Човекът е Ин (Субектът):</strong> Първоизточник на живо съзнание, воля, свободна стойка и спонтанно творчество.</li>
-              <li><strong>Технологията е Ян (Инструментът):</strong> Чиста изчислителна мощ, действаща тихо, енергийно автономно и в пълно подчинение на човека.</li>
-            </ul>
-            <p>
-              Ние създаваме хардуер и код, които зачитат човешкото достойнство, пазят неприкосновеността на личния живот и оставят тялото и разума напълно свободни.
-            </p>
-            <div class="manifesto-signature" id="manifesto-signature">
-              <strong>DYNKV Studio Leadership</strong><br>
-              <span>Основател и Главен архитект · DYNKV Studio, Хелзинки</span>
-            </div>
-          </div>
+          <div class="manifesto-text-col" id="manifesto-body-text"><p><strong>DYNKV Studio</strong> was not conceived in a sterile corporate office. It is the culmination of three decades of real-world human experience forged across physical reality, fused with an understanding of Yin/Yang balance and applied mathematical sovereignty.</p>
+<p>The modern digital industry took an ungrounded turn: immobilizing the body in chairs, straining user posture, and siphoning private consciousness and biometric data into centralized corporate clouds.</p>
+<p>Our paradigm is <strong>Yin/Yang Symbiosis</strong>:</p>
+<ul class="manifesto-list">
+  <li><strong>The Human is Yin (The Subject):</strong> The sovereign source of consciousness, volition, upright posture, and spontaneous vitality.</li>
+  <li><strong>Technology is Yang (The Instrument):</strong> Pure computational rigor acting silently, energetically self-sustaining, and in service to human will.</li>
+</ul>
+<p>We forge hardware and software architectures that respect human sovereignty, protect privacy, and leave body and mind entirely free.</p></div>
         </div>
 
         <!-- The Three Foundation Papers (Expandable Modals) -->
         <div class="foundations-strip">
-          <div class="foundations-heading" id="foundations-main-heading">
-            <span>📜</span> Философски Основи & Стратегически Документи
-          </div>
+          <div class="foundations-heading" id="foundations-main-heading"><span>📜</span> Philosophical Foundations & Strategic Papers</div>
           <div class="foundations-grid">
             
             <!-- Doc 1 Card -->
             <div class="foundation-card">
               <div>
-                <h4 id="fcard1-title">Човекът и Технологичният Преход</h4>
-                <p id="fcard1-sub">Свободен избор, мярка на наномащаба и принципът на Мекия път (У-вей) в епохата на интелигентните алгоритми.</p>
+                <h4 id="fcard1-title">Humanity & Technological Transition</h4>
+                <p id="fcard1-sub">Free choice, moral measure at nanoscale, and the Soft Path (Wu Wei) in the era of intelligent algorithms.</p>
               </div>
-              <button class="btn-read-doc" onclick="openDocModal('doc1')" id="fcard1-btn">
-                <span>📖 Прочети документа</span> &rarr;
-              </button>
+              <button class="btn-read-doc" onclick="openDocModal('doc1')" id="fcard1-btn"><span>📖 Read Paper</span> &rarr;</button>
             </div>
 
             <!-- Doc 2 Card -->
             <div class="foundation-card">
               <div>
-                <h4 id="fcard2-title">Етика, Тяло и Взаимодействие (HCI)</h4>
-                <p id="fcard2-sub">Човешко-центриран хардуер, запазване на изправената стойка, биомеханично облекчение и пасивна термодинамика.</p>
+                <h4 id="fcard2-title">Ethics, Body & Interaction (HCI)</h4>
+                <p id="fcard2-sub">Human-centered hardware, upright postural integrity, biomechanical relief, and passive dissipation.</p>
               </div>
-              <button class="btn-read-doc" onclick="openDocModal('doc2')" id="fcard2-btn">
-                <span>📖 Прочети документа</span> &rarr;
-              </button>
+              <button class="btn-read-doc" onclick="openDocModal('doc2')" id="fcard2-btn"><span>📖 Read Paper</span> &rarr;</button>
             </div>
 
             <!-- Doc 3 Card -->
             <div class="foundation-card">
               <div>
-                <h4 id="fcard3-title">Европейският Хоризонт и Данните</h4>
-                <p id="fcard3-sub">Суверенитет на данните, отворен софтуерен стек (Zephyr RTOS & Linux) и кръгова индустриална култура.</p>
+                <h4 id="fcard3-title">The European Horizon & Data</h4>
+                <p id="fcard3-sub">Data sovereignty, auditable open stack (Zephyr RTOS & Linux), and circular industrial culture.</p>
               </div>
-              <button class="btn-read-doc" onclick="openDocModal('doc3')" id="fcard3-btn">
-                <span>📖 Прочети документа</span> &rarr;
-              </button>
+              <button class="btn-read-doc" onclick="openDocModal('doc3')" id="fcard3-btn"><span>📖 Read Paper</span> &rarr;</button>
             </div>
 
             <!-- Philosophy Audio Card: NANO ROI (Suno) -->
             <div class="foundation-card foundation-audio-card">
               <div>
                 <div class="foundation-audio-pill notranslate" translate="no">🎵 SUNO AUDIO · PHILOSOPHY</div>
-                <h4 id="fcard4-title">NANO ROI · Философски Саундтрак</h4>
-                <p id="fcard4-sub">Музикален израз на философията на наномащаба — балансът между човешката мярка, тихата технология и Мекия път (У-вей).</p>
+                <h4 id="fcard4-title">NANO ROI · Philosophical Soundtrack</h4>
+                <p id="fcard4-sub">Musical expression of nanoscale philosophy — the equilibrium between human measure, silent technology, and the Soft Path (Wu Wei).</p>
               </div>
-              <a href="https://suno.com/s/nK0af4fVgKTyX79g" target="_blank" rel="noopener noreferrer" class="btn-read-doc btn-listen-suno" id="fcard4-btn">
-                <span>▶ Слушай в Suno</span> ↗
-              </a>
+              <a href="https://suno.com/s/nK0af4fVgKTyX79g" target="_blank" rel="noopener noreferrer" class="btn-read-doc btn-listen-suno" id="fcard4-btn"><span>▶ Listen on Suno</span> ↗</a>
             </div>
 
           </div>
@@ -4899,45 +4772,38 @@
        ========================================================= -->
     <section class="section" id="collaboration">
       <div class="collab-card-wrapper">
-        <div class="collab-badge-top" id="collab-badge">ОТВОРЕНО СЪТРУДНИЧЕСТВО · ИНЖЕНЕРЕН И НАУЧЕН ЕКИП 2026</div>
-        <h2 class="collab-heading" id="collab-heading">🌱 Семето на Технологичния Суверенитет</h2>
-        <p class="collab-sub" id="collab-sub">
-          В <strong>DYNKV Studio</strong> вярваме, че устойчивите инженерни решения се коват в открития, добронамерен сблъсък на различни гледни точки. Положихме инженерната база (семето) чрез проекта <strong>PERIFERIS</strong>. Сега отваряме вратите на студиото за специалисти, учени и практици:
-        </p>
+        <div class="collab-badge-top" id="collab-badge">OPEN COLLABORATION · ENGINEERING & SCIENTIFIC TEAM 2026</div>
+        <h2 class="collab-heading" id="collab-heading">🌱 The Seed of Technological Sovereignty</h2>
+        <p class="collab-sub" id="collab-sub">At <strong>DYNKV Studio</strong>, we believe enduring engineering is forged through open, constructive dialogue and shared craftsmanship. We laid the fundamental seed via the <strong>PERIFERIS</strong> initiative. We now open our studio to engineers, applied physicists, and practitioners:</p>
 
         <!-- The 5 Roles Grid -->
         <div class="collab-roles-grid">
           <div class="collab-role-card">
-            <h4 id="role1-title">⚙️ Прецизна Механика & CNC</h4>
-            <p id="role1-sub">Оптимизиране на плъзгащи Delrin/PTFE релси, 5-осна CNC обработка на титан Ti-6Al-4V и спирални FPC ленти с над 500 000 цикъла живот.</p>
+            <h4 id="role1-title">⚙️ Precision Mechanics & CNC</h4>
+            <p id="role1-sub">Refining sliding Delrin/PTFE rails, 5-axis CNC machining of Grade-5 Titanium (Ti-6Al-4V), and clock-spring FPC ribbons exceeding 500,000 cycles.</p>
           </div>
           <div class="collab-role-card">
-            <h4 id="role2-title">🔬 Физици & Енергиен Харвестинг</h4>
-            <p id="role2-sub">Пиезоелектрични (PZT) и трибоелектрични (TENG) генератори в подметката, термоелектрика (Зеебек) и биомеханика на походката.</p>
+            <h4 id="role2-title">🔬 Physicists & Energy Harvesting</h4>
+            <p id="role2-sub">Piezoelectric (PZT) and triboelectric (TENG) sole harvesters, Seebeck thermal reclaimers, and real-time gait biomechanics.</p>
           </div>
           <div class="collab-role-card">
-            <h4 id="role3-title">💻 Вградени Системи (RTOS & Linux)</h4>
-            <p id="role3-sub">Свръхниска консумация за микроконтролери (Nordic nRF5340 / ESP32-S3) под Zephyr RTOS, BLE 5.4, UWB и криптирани драйвери.</p>
+            <h4 id="role3-title">💻 Embedded Systems (RTOS & Linux)</h4>
+            <p id="role3-sub">Deterministic ultra-low-power firmware for MCUs (Nordic nRF5340 / ESP32-S3) on Zephyr RTOS, BLE 5.4, UWB, and zero-backdoor drivers.</p>
           </div>
           <div class="collab-role-card">
-            <h4 id="role4-title">🎨 UI/UX Архитекти (KDE Plasma)</h4>
-            <p id="role4-sub">Адаптивни потребителски среди за KDE Plasma 6 и Wayland за панорамни ламели, PipeWire пространствено аудио и офлайн картография.</p>
+            <h4 id="role4-title">🎨 UI/UX Architects (KDE Plasma)</h4>
+            <p id="role4-sub">Convergent user interfaces for KDE Plasma 6 and Wayland on panoramic lamellae, PipeWire spatial audio, and offline mapping.</p>
           </div>
           <div class="collab-role-card">
-            <h4 id="role5-title">🥾 Полеви Тестери & Практици</h4>
-            <p id="role5-sub">Планинари, спортисти и майстори с богат практически опит, които подлагат прототипите на реални тестове преди серийно производство.</p>
+            <h4 id="role5-title">🥾 Field Testers & Practitioners</h4>
+            <p id="role5-sub">Mountaineers, endurance athletes, and craftsmen testing prototypes across real-world harsh environments prior to commercial tooling.</p>
           </div>
         </div>
 
         <!-- CTA Strip -->
         <div class="collab-cta-strip">
-          <div class="collab-cta-text" id="collab-cta-text">
-            <strong>Споделяте ли нашата страст към истински европейски хардуерен суверенитет?</strong><br>
-            Всяка техническа гледна точка има значение. Пишете директно на инженерния кръг на DYNKV Studio: <strong>contact@dynkv.com</strong>
-          </div>
-          <button class="btn-collab-full" onclick="openDocModal('doc4')" id="btn-collab-modal">
-            <span>📜 Отвори Пълната Харта за Сътрудничество</span> &rarr;
-          </button>
+          <div class="collab-cta-text" id="collab-cta-text"><strong>Do you share our drive for true European hardware sovereignty?</strong><br>Every engineering perspective matters. Connect directly with the DYNKV Studio core: <strong>contact@dynkv.com</strong></div>
+          <button class="btn-collab-full" onclick="openDocModal('doc4')" id="btn-collab-modal"><span>📜 Open Full Collaboration Charter</span> &rarr;</button>
         </div>
 
       </div>
@@ -4956,7 +4822,7 @@
     <!-- Technology Ecosystem / NVIDIA Developer Badge Card -->
     <div style="max-width: 520px; margin: 36px auto 0; padding: 0 16px;">
       <div class="patent-item-box nvidia-dev-card">
-        <div class="patent-item-label" id="lbl-nvidia-dev">Технологична Екосистема</div>
+        <div class="patent-item-label" id="lbl-nvidia-dev">Technology Ecosystem</div>
         <div class="nvidia-dev-header notranslate" translate="no">
           <div class="nvidia-dev-title">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -4968,9 +4834,7 @@
           </div>
           <span class="nvidia-dev-chip">Program Member</span>
         </div>
-        <div style="font-size: 12.5px; color: var(--text-muted); margin-top: 8px; line-height: 1.55;" id="desc-nvidia-dev">
-          Участник в програмата <strong>NVIDIA Developer</strong>.
-        </div>
+        <div style="font-size: 12.5px; color: var(--text-muted); margin-top: 8px; line-height: 1.55;" id="desc-nvidia-dev">Member of the <strong>NVIDIA Developer Program</strong>.</div>
         <a href="https://developer.nvidia.com/" target="_blank" rel="noopener noreferrer" class="nvidia-dev-link" id="link-nvidia-dev">
           <span>developer.nvidia.com</span> ↗
         </a>
@@ -4980,19 +4844,17 @@
     <!-- Official Contact Section -->
     <section id="contact">
       <div class="contact-section">
-        <h2 class="contact-title" id="title-contact">Свържете се с DYNKV Studio</h2>
-        <p class="contact-sub" id="sub-contact">Официална комуникационна мрежа за технологичен трансфер, инвестиции и партньорства.</p>
+        <h2 class="contact-title" id="title-contact">Contact D.Y.N.K.V. Studio</h2>
+        <p class="contact-sub" id="sub-contact">Official communications network for partnerships, tech inquiries, and investments.</p>
         
         <div class="mail-cards-grid" style="display: flex; justify-content: center; max-width: 440px; margin: 0 auto 28px;">
           <a href="mailto:contact@dynkv.com" class="mail-card-item" style="width: 100%; text-align: center;">
-            <span class="mail-role" id="role-c1">Официален контакт</span>
+            <span class="mail-role" id="role-c1">Official Contact</span>
             <span class="mail-address">contact@dynkv.com</span>
           </a>
         </div>
 
-        <p style="font-size: 12px; color: var(--text-muted);" id="loc-contact">
-          Хелзинки, Финландия · Официален домейн: <strong>dynkv.com</strong> · Защитена пощенска мрежа Proton
-        </p>
+        <p style="font-size: 12px; color: var(--text-muted);" id="loc-contact">Helsinki, Finland · Official domain: <strong>dynkv.com</strong> · Proton Encrypted Network</p>
       </div>
     </section>
 
@@ -5021,6 +4883,11 @@
 
       <p style="margin-top: 12px; font-size: 11.5px;" id="footer-copy">
         © 2026 DYNKV Studio · Helsinki, Finland · All rights reserved.
+      </p>
+      <p style="margin-top: 8px; font-size: 11.5px; color: var(--text-muted);" id="footer-legal-links">
+        <a href="privacy.html" style="color: var(--text-muted); text-decoration: none; margin: 0 8px;">Privacy Policy</a> ·
+        <a href="terms.html" style="color: var(--text-muted); text-decoration: none; margin: 0 8px;">Terms &amp; Legal Notice</a> ·
+        <a href="mailto:contact@dynkv.com" style="color: var(--text-muted); text-decoration: none; margin: 0 8px;">contact@dynkv.com</a>
       </p>
     </div>
   </footer>
@@ -5475,7 +5342,7 @@
 <li><strong>100% Офлайн суверенитет (Zero Internet):</strong> Пълно уединение без изпращане на аудио към облак и без рекламни тракери.</li>
 <li><strong>Препоръчан хардуер:</strong> Перфектно оптимизиран за стандартни кабелни слушалки (3.5 mm / USB-C) за постигане на нулев лаг.</li>
 <li><strong>Статус на приложението:</strong> В активен процес на разработка. Затворена алфа фаза. Очаквайте официалния рилийз скоро в Google Play!</li>`,
-        patentDescText: "Интелектуалната собственост, кинематичната механика, алгоритмите и архитектурата на екосистемата са защитена авторска собственост на DYNKV Studio с патентна документация в процес на подаване.",
+        patentDescText: "Интелектуалната собственост, кинематичната механика, алгоритмите и архитектурата на екосистемата са собствена разработка на DYNKV Studio с подадена заявка; не се претендират издадени патентни права на този етап.",
 
         titleContact: "Свържете се с D.Y.N.K.V. Studio",
         subContact: "Официална комуникационна мрежа за технологичен трансфер, инвестиции и партньорства.",
@@ -5573,7 +5440,7 @@
         wcsstpLblLat: "Скорост на Валидация:",
         wcsstpLblEuaia: "EU AI Act (Чл. 50):",
         wcsstpLblPrivacy: "Защита на Данните:",
-        wcsstpSealText: "DYNKV Studio WCSSTP™ Engine · Патентно защитен протокол за автентичност",
+        wcsstpSealText: "Илюстративно клиентско демо · Собствен протокол (подадена заявка; не е издаден патент)",
         roleC1: "Официален контакт",
         locContact: "Хелзинки, Финландия · Официален домейн: <strong>dynkv.com</strong> · Защитена пощенска мрежа Proton",
         footerFormula: "Природа + Технологии + Човечност = Хармония",
@@ -5722,7 +5589,7 @@
 <li><strong>100% Offline Sovereignty (Zero Internet):</strong> Total privacy with zero audio sent to clouds and zero tracking analytics.</li>
 <li><strong>Recommended Hardware:</strong> Optimized for standard wired earphones (3.5mm / USB-C) to achieve genuine zero-lag playback.</li>
 <li><strong>App Status:</strong> In active development. Closed alpha testing underway. Official release coming soon to Google Play!</li>`,
-        patentDescText: "Proprietary IP, kinematic mechanics, behavioral algorithms, and architecture are protected intellectual property of DYNKV Studio with patent filings in progress.",
+        patentDescText: "Proprietary IP, kinematic mechanics, behavioral algorithms, and architecture of DYNKV Studio. Patent application filed; no granted patent rights are claimed at this stage.",
 
         titleContact: "Contact D.Y.N.K.V. Studio",
         subContact: "Official communications network for partnerships, tech inquiries, and investments.",
@@ -5814,13 +5681,13 @@
         role5Sub: "Mountaineers, endurance athletes, and craftsmen testing prototypes across real-world harsh environments prior to commercial tooling.",
         collabCtaText: "<strong>Do you share our drive for true European hardware sovereignty?</strong><br>Every engineering perspective matters. Connect directly with the DYNKV Studio core: <strong>contact@dynkv.com</strong>",
         btnCollabModal: "<span>📜 Open Full Collaboration Charter</span> &rarr;",
-        wcsstpLblMode: "Security Mode:",
-        wcsstpLblHuman: "Cognitive Human Resonance:",
-        wcsstpLblBot: "Synthetic Bot Risk:",
-        wcsstpLblLat: "Validation Latency:",
+        wcsstpLblMode: "Engine Mode:",
+        wcsstpLblHuman: "Heuristic Score (Demo):",
+        wcsstpLblBot: "Automation Signals:",
+        wcsstpLblLat: "JS Eval Time (Live):",
         wcsstpLblEuaia: "EU AI Act (Art. 50):",
-        wcsstpLblPrivacy: "Data Sovereignty:",
-        wcsstpSealText: "DYNKV Studio WCSSTP™ Engine · Patent-Protected Authenticity Protocol",
+        wcsstpLblPrivacy: "Client Data:",
+        wcsstpSealText: "Illustrative client-side demo · Proprietary protocol (application filed; not granted patent)",
         roleC1: "Official Contact",
         locContact: "Helsinki, Finland · Official domain: <strong>dynkv.com</strong> · Proton Encrypted Network",
         footerFormula: "Nature + Technology + Humanity = Harmony",
@@ -5982,7 +5849,7 @@
 
   
     // =========================================================
-    // WCSSTP™ LIVE ACTIVE SHIELD & COGNITIVE SENTINEL ENGINE
+    // WCSSTP™ CLIENT-SIDE HEURISTIC DEMO HUD (REAL TIMING)
     // =========================================================
     (function initWcsstpSentinel() {
       let pointerMoveCount = 0;
@@ -5991,7 +5858,7 @@
       let scrollEntropy = 0;
       let isAutomatedBot = false;
 
-      // 1. Headless environment heuristics
+      // 1. Headless / automation browser hints (client-side only)
       if (navigator.webdriver || !navigator.languages || navigator.languages.length === 0) {
         isAutomatedBot = true;
       }
@@ -5999,13 +5866,12 @@
         isAutomatedBot = true;
       }
 
-      // 2. Passive Ambient Human Biomechanics Tracker
+      // 2. Passive local interaction counters (never transmitted off-device)
       window.addEventListener('mousemove', function(e) {
         pointerMoveCount++;
         const now = performance.now();
         const dt = now - lastMoveTime;
         if (dt > 0 && dt < 200) {
-          // Calculate natural biological micro-jitter
           const jitter = Math.abs((e.movementX || 0) - (e.movementY || 0));
           microJitterSum += jitter;
         }
@@ -6020,28 +5886,46 @@
 
       function getQualiaScore() {
         if (isAutomatedBot) return 0.0;
-        let score = 88.0;
-        // Human interaction rewards
-        if (pointerMoveCount > 5) score += 6.5;
-        if (pointerMoveCount > 25) score += 4.0;
-        if (scrollEntropy > 2) score += 1.3;
-        if (microJitterSum > 10) score += 0.2;
-        return Math.min(99.9, score).toFixed(1);
+        let score = 50.0;
+        if (pointerMoveCount > 0) score += Math.min(25.0, pointerMoveCount * 1.25);
+        if (scrollEntropy > 0) score += Math.min(12.0, scrollEntropy * 2.0);
+        if (microJitterSum > 0) score += Math.min(12.0, microJitterSum * 0.15);
+        return Math.min(99.0, score).toFixed(1);
       }
 
       function updateWcsstpStatus() {
+        const t0 = performance.now();
         const score = getQualiaScore();
+        const botFlag = isAutomatedBot ? 'Detected (Heuristic)' : 'None detected';
+        // Repeat lightweight pure eval 100x when sub-resolution clock returns 0
+        let elapsedUs = (performance.now() - t0) * 1000;
+        if (elapsedUs <= 0) {
+          const tBench = performance.now();
+          let sink = 0;
+          for (let i = 0; i < 100; i++) {
+            sink += Number(getQualiaScore());
+          }
+          elapsedUs = ((performance.now() - tBench) * 1000) / 100;
+          if (sink < 0) elapsedUs = 0;
+        }
+
         const scoreEl = document.getElementById('wcsstp-score-val');
         const barEl = document.getElementById('wcsstp-bar-val');
         const telemetryScore = document.getElementById('wcsstp-tel-score');
+        const botEl = document.getElementById('wcsstp-bot-val');
         const latencyEl = document.getElementById('wcsstp-latency-val');
 
         if (scoreEl) scoreEl.innerText = score + '%';
         if (barEl) barEl.style.width = score + '%';
-        if (telemetryScore) telemetryScore.innerText = score + '%';
+        if (telemetryScore) telemetryScore.innerText = score + '% (Demo)';
+        if (botEl) {
+          botEl.innerText = botFlag;
+          botEl.className = isAutomatedBot ? 'val-warn notranslate' : 'val-green notranslate';
+        }
         if (latencyEl) {
-          const lat = (Math.random() * 8 + 18).toFixed(1);
-          latencyEl.innerText = lat + ' µs';
+          latencyEl.innerText = elapsedUs >= 1000
+            ? (elapsedUs / 1000).toFixed(2) + ' ms'
+            : Math.max(0.1, elapsedUs).toFixed(1) + ' µs';
         }
       }
 
@@ -6052,9 +5936,8 @@
         }
       };
 
-      // Periodic ambient refresh
       setInterval(updateWcsstpStatus, 3000);
-      setTimeout(updateWcsstpStatus, 800);
+      setTimeout(updateWcsstpStatus, 400);
     })();
 
   </script>
@@ -6066,72 +5949,75 @@
       <div class="doc-modal-container" role="dialog" aria-modal="true">
         <div class="doc-modal-header">
           <div class="doc-modal-title-box">
-            <h3 id="doc-modal-title">Документ на DYNKV Studio</h3>
-            <span id="doc-modal-subtitle">Официален философски манифест · Хелзинки · 2026</span>
+            <h3 id="doc-modal-title">DYNKV Studio Document</h3>
+            <span id="doc-modal-subtitle">Official Philosophical Manifesto · Helsinki · 2026</span>
           </div>
-          <button class="doc-modal-close-btn" onclick="closeDocModal()" title="Затвори (ESC)">&times;</button>
+          <button class="doc-modal-close-btn" onclick="closeDocModal()" title="Close (ESC)">&times;</button>
         </div>
         <div class="doc-modal-body" id="doc-modal-content">
           <!-- Dynamic article content injected here -->
         </div>
         <div class="doc-modal-footer" id="doc-modal-footer">
-          Документът е заверен и защитен в когнитивния регистър на DYNKV Studio · Хелзинки · 2026
+          Document certified and registered in the DYNKV Studio cognitive registry · Helsinki · 2026
         </div>
       </div>
     </div>
 
 
     <!-- =========================================================
-       WCSSTP™ ACTIVE DEFENSE SENTINEL HUD (BOTTOM-RIGHT)
+       WCSSTP™ CLIENT-SIDE HEURISTIC DEMO HUD (BOTTOM-RIGHT)
        ========================================================= -->
-    <div class="wcsstp-hud-badge" id="wcsstp-badge" onclick="toggleWcsstpTelemetry()" title="WCSSTP™ Will-to-Consciousness SeaSickTest Shield · Click for Live Diagnostics">
+    <div class="wcsstp-hud-badge" id="wcsstp-badge" onclick="toggleWcsstpTelemetry()" title="WCSSTP™ Client-Side Heuristic Demo · Click for Live Browser Timing">
       <span class="wcsstp-status-dot" id="wcsstp-dot"></span>
-      <span class="wcsstp-hud-text notranslate" translate="no">🛡️ WCSSTP™ SHIELD</span>
-      <span class="wcsstp-hud-score" id="wcsstp-score-val">99.2%</span>
+      <span class="wcsstp-hud-text notranslate" translate="no">🛡️ WCSSTP™ DEMO</span>
+      <span class="wcsstp-hud-score" id="wcsstp-score-val">—</span>
     </div>
 
-    <!-- Live Telemetry Diagnostics Drawer -->
+    <!-- Live Browser-Side Demo Diagnostics Drawer -->
     <div class="wcsstp-telemetry-panel" id="wcsstp-telemetry">
       <div class="wcsstp-telemetry-header">
-        <h4 class="notranslate" translate="no">🛡️ WCSSTP™ Protocol Diagnostics</h4>
+        <h4 class="notranslate" translate="no">🛡️ WCSSTP™ Local Demo</h4>
         <button class="wcsstp-close-mini" onclick="toggleWcsstpTelemetry()">&times;</button>
       </div>
 
       <div class="wcsstp-stat-row">
-        <span id="wcsstp-lbl-mode">Защитен Режим:</span>
-        <strong class="val-green notranslate" translate="no">FAIL-CLOSED ACTIVE</strong>
+        <span id="wcsstp-lbl-mode">Engine Mode:</span>
+        <strong class="val-cyan notranslate" translate="no">CLIENT HEURISTIC DEMO</strong>
       </div>
 
       <div class="wcsstp-stat-row">
-        <span id="wcsstp-lbl-human">Когнитивен Човешки Резонанс:</span>
-        <strong class="val-cyan" id="wcsstp-tel-score">99.2%</strong>
+        <span id="wcsstp-lbl-human">Heuristic Score (Demo):</span>
+        <strong class="val-cyan" id="wcsstp-tel-score">50.0% (Demo)</strong>
       </div>
       <div class="wcsstp-bar-wrap">
-        <div class="wcsstp-bar-fill" id="wcsstp-bar-val" style="width: 99.2%;"></div>
+        <div class="wcsstp-bar-fill" id="wcsstp-bar-val" style="width: 50%;"></div>
       </div>
 
       <div class="wcsstp-stat-row">
-        <span id="wcsstp-lbl-bot">Риск от Синтетичен Бот:</span>
-        <strong class="val-green notranslate" translate="no">0.0% (Defended)</strong>
+        <span id="wcsstp-lbl-bot">Automation Signals:</span>
+        <strong class="val-green notranslate" id="wcsstp-bot-val" translate="no">None detected</strong>
       </div>
 
       <div class="wcsstp-stat-row">
-        <span id="wcsstp-lbl-lat">Скорост на Валидация:</span>
-        <strong class="val-cyan" id="wcsstp-latency-val">22.4 µs</strong>
+        <span id="wcsstp-lbl-lat">JS Eval Time (Live):</span>
+        <strong class="val-cyan" id="wcsstp-latency-val">—</strong>
       </div>
 
       <div class="wcsstp-stat-row">
-        <span id="wcsstp-lbl-euaia">EU AI Act (Чл. 50):</span>
-        <strong class="val-green notranslate" translate="no">Compliant · Sealed</strong>
+        <span id="wcsstp-lbl-euaia">EU AI Act (Art. 50):</span>
+        <strong class="val-green notranslate" translate="no">Designed for Transparency</strong>
       </div>
 
       <div class="wcsstp-stat-row">
-        <span id="wcsstp-lbl-privacy">Защита на Данните:</span>
-        <strong class="val-green notranslate" translate="no">100% Zero-PII / Local</strong>
+        <span id="wcsstp-lbl-privacy">Client Data:</span>
+        <strong class="val-green notranslate" translate="no">Local-Only · Zero-PII</strong>
       </div>
 
       <div class="wcsstp-seal-footer" id="wcsstp-seal-text">
-        DYNKV Studio WCSSTP™ Engine · Патентно защитен протокол за автентичност
+        Illustrative client-side demo · Proprietary protocol (application filed; not granted patent)
+      </div>
+      <div style="text-align: center; margin-top: 6px; font-size: 10.5px;">
+        <a href="https://github.com/galaxysolardoom/dynkv.com/tree/main/wcsstp-benchmark" target="_blank" rel="noopener noreferrer" style="color: var(--cyan); text-decoration: none;">Audited SHA-512 Benchmark Dossier ↗</a>
       </div>
     </div>
 
